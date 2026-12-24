@@ -1,0 +1,1104 @@
+{
+ "JLL": {
+  "long": "japan lifeline",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "CPLV": {
+  "long": "certain lease",
+  "defs": 3,
+  "mentions": 16,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "PBGC": {
+  "long": "pension benefit guaranty corporation",
+  "defs": 1,
+  "mentions": 64,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "SSRA": {
+  "long": "social security retirement age",
+  "defs": 1,
+  "mentions": 3,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "IRA": {
+  "long": "individual retirement account",
+  "defs": 1,
+  "mentions": 6,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "QDRO": {
+  "long": "qualified domestic relations order",
+  "defs": 1,
+  "mentions": 3,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "CASp": {
+  "long": "certified access specialist",
+  "defs": 2,
+  "mentions": 9,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "PDF": {
+  "long": "portable document format",
+  "defs": 2,
+  "mentions": 22,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "TEXAS": {
+  "long": "toronto dominion",
+  "defs": 3,
+  "mentions": 23,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "FAST": {
+  "long": "fast automated securities transfer",
+  "defs": 9,
+  "mentions": 9,
+  "siblings": [
+   "TARGET"
+  ],
+  "close_siblings": [
+   "TARGET"
+  ]
+ },
+ "IND": {
+  "long": "investigational new drug",
+  "defs": 3,
+  "mentions": 92,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "FDA": {
+  "long": "food and drug administration",
+  "defs": 4,
+  "mentions": 168,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "PCBs": {
+  "long": "polychlorinated biphenyls",
+  "defs": 3,
+  "mentions": 5,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "SPE": {
+  "long": "society of petroleum engineers",
+  "defs": 1,
+  "mentions": 8,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "OSH": {
+  "long": "of general atlantic",
+  "defs": 11,
+  "mentions": 494,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "RCRA": {
+  "long": "resource conservation and recovery act",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "NDAA",
+   "FOIA",
+   "TSA",
+   "DSCA",
+   "PHSA"
+  ],
+  "close_siblings": [
+   "DSCA"
+  ]
+ },
+ "EC": {
+  "long": "eu regulation",
+  "defs": 3,
+  "mentions": 13,
+  "siblings": [
+   "ITAR",
+   "FAR"
+  ],
+  "close_siblings": []
+ },
+ "LNG": {
+  "long": "liquefied natural gas",
+  "defs": 1,
+  "mentions": 213,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "LPDES": {
+  "long": "louisiana pollutant discharge elimination system",
+  "defs": 3,
+  "mentions": 5,
+  "siblings": [
+   "EMS"
+  ],
+  "close_siblings": [
+   "EMS"
+  ]
+ },
+ "SCV": {
+  "long": "submerged combustion vaporizers",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "SHPO": {
+  "long": "state historic preservation office",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "HRPO"
+  ],
+  "close_siblings": [
+   "HRPO"
+  ]
+ },
+ "TARGET": {
+  "long": "trans-european automated real-time gross settlement express transfer",
+  "defs": 1,
+  "mentions": 7,
+  "siblings": [
+   "FAST"
+  ],
+  "close_siblings": []
+ },
+ "CGL": {
+  "long": "commercial general liability",
+  "defs": 4,
+  "mentions": 4,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "AAV": {
+  "long": "adeno-associated virus",
+  "defs": 5,
+  "mentions": 59,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "BOMA": {
+  "long": "building owners and managers association",
+  "defs": 1,
+  "mentions": 13,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "CDRs": {
+  "long": "complementarity-determining regions",
+  "defs": 1,
+  "mentions": 7,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "ICH": {
+  "long": "international conference on harmonization",
+  "defs": 1,
+  "mentions": 14,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "PGR": {
+  "long": "post grant reviews",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "IPR"
+  ],
+  "close_siblings": [
+   "IPR"
+  ]
+ },
+ "IPR": {
+  "long": "inter partes reviews",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "PGR"
+  ],
+  "close_siblings": [
+   "PGR"
+  ]
+ },
+ "YSOA": {
+  "long": "yield supplement overcollateralization amount",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "ATI": {
+  "long": "advanced technology international",
+  "defs": 4,
+  "mentions": 4,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "MCDC": {
+  "long": "medical cbrn defense consortium",
+  "defs": 5,
+  "mentions": 160,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "OTA": {
+  "long": "other transaction agreement",
+  "defs": 7,
+  "mentions": 70,
+  "siblings": [
+   "PA",
+   "ABL"
+  ],
+  "close_siblings": []
+ },
+ "NDAA": {
+  "long": "national defense authorization act",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "RCRA",
+   "FOIA",
+   "TSA",
+   "DSCA",
+   "PHSA"
+  ],
+  "close_siblings": [
+   "DSCA"
+  ]
+ },
+ "CMF": {
+  "long": "consortium management firm",
+  "defs": 6,
+  "mentions": 150,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "AO": {
+  "long": "agreements officer",
+  "defs": 2,
+  "mentions": 34,
+  "siblings": [
+   "ATO"
+  ],
+  "close_siblings": [
+   "ATO"
+  ]
+ },
+ "AOR": {
+  "long": "agreements officer representative",
+  "defs": 5,
+  "mentions": 39,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "RPP": {
+  "long": "request for prototype proposal",
+  "defs": 4,
+  "mentions": 15,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "PA": {
+  "long": "project agreement",
+  "defs": 2,
+  "mentions": 18,
+  "siblings": [
+   "OTA",
+   "ABL"
+  ],
+  "close_siblings": []
+ },
+ "PAH": {
+  "long": "project agreement holder",
+  "defs": 1,
+  "mentions": 290,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "TDL": {
+  "long": "technical direction letter",
+  "defs": 2,
+  "mentions": 9,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "CBRN": {
+  "long": "chemical biological radiological and nuclear",
+  "defs": 1,
+  "mentions": 9,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "MCS": {
+  "long": "major medical countermeasure systems",
+  "defs": 1,
+  "mentions": 15,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "RWP": {
+  "long": "request for white papers",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "SOW": {
+  "long": "statement of work",
+  "defs": 1,
+  "mentions": 6,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "ADM": {
+  "long": "advanced development and manufacturing",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "FTR": {
+  "long": "final technical report",
+  "defs": 1,
+  "mentions": 5,
+  "siblings": [
+   "CSR",
+   "ICSRs"
+  ],
+  "close_siblings": []
+ },
+ "SF": {
+  "long": "standard form",
+  "defs": 1,
+  "mentions": 15,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "DTIC": {
+  "long": "defense technical information center",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "ANSI": {
+  "long": "american national standards institute",
+  "defs": 1,
+  "mentions": 11,
+  "siblings": [
+   "CRI"
+  ],
+  "close_siblings": []
+ },
+ "GAAP": {
+  "long": "generally accepted accounting principles",
+  "defs": 1,
+  "mentions": 538,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "DoD": {
+  "long": "department of defense",
+  "defs": 3,
+  "mentions": 26,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "FOIA": {
+  "long": "freedom of information act",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [
+   "RCRA",
+   "NDAA",
+   "TSA",
+   "DSCA",
+   "PHSA"
+  ],
+  "close_siblings": []
+ },
+ "TSA": {
+  "long": "trade secrets act",
+  "defs": 1,
+  "mentions": 6,
+  "siblings": [
+   "RCRA",
+   "NDAA",
+   "FOIA",
+   "DSCA",
+   "PHSA"
+  ],
+  "close_siblings": [
+   "DSCA",
+   "PHSA"
+  ]
+ },
+ "SBIR": {
+  "long": "small business innovation research program",
+  "defs": 1,
+  "mentions": 10,
+  "siblings": [
+   "RAMP"
+  ],
+  "close_siblings": []
+ },
+ "ITAR": {
+  "long": "international traffic in arms regulation",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "EC",
+   "FAR"
+  ],
+  "close_siblings": [
+   "FAR"
+  ]
+ },
+ "MCTL": {
+  "long": "military critical technologies list",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "GFP": {
+  "long": "government furnished property",
+  "defs": 1,
+  "mentions": 3,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "CDI": {
+  "long": "covered defense information",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "CUI",
+   "PCPI",
+   "CPI"
+  ],
+  "close_siblings": [
+   "CUI",
+   "PCPI",
+   "CPI"
+  ]
+ },
+ "SP": {
+  "long": "special publication",
+  "defs": 1,
+  "mentions": 3,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "CUI": {
+  "long": "controlled unclassified information",
+  "defs": 5,
+  "mentions": 5,
+  "siblings": [
+   "CDI",
+   "PCPI",
+   "CPI"
+  ],
+  "close_siblings": [
+   "CDI",
+   "PCPI",
+   "CPI"
+  ]
+ },
+ "TPP": {
+  "long": "technology protection plans",
+  "defs": 2,
+  "mentions": 2,
+  "siblings": [
+   "IPPP",
+   "PPP"
+  ],
+  "close_siblings": []
+ },
+ "IPPP": {
+  "long": "interim program protection plans",
+  "defs": 2,
+  "mentions": 2,
+  "siblings": [
+   "TPP",
+   "PPP"
+  ],
+  "close_siblings": []
+ },
+ "PPP": {
+  "long": "program protection plans",
+  "defs": 2,
+  "mentions": 2,
+  "siblings": [
+   "TPP",
+   "IPPP"
+  ],
+  "close_siblings": []
+ },
+ "FAR": {
+  "long": "federal acquisition regulation",
+  "defs": 3,
+  "mentions": 7,
+  "siblings": [
+   "EC",
+   "ITAR"
+  ],
+  "close_siblings": [
+   "ITAR"
+  ]
+ },
+ "DFARS": {
+  "long": "defense federal acquisition regulation supplement",
+  "defs": 2,
+  "mentions": 14,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "FPCON": {
+  "long": "force protection condition",
+  "defs": 1,
+  "mentions": 3,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "ATO": {
+  "long": "anti-terrorism officer",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [
+   "AO"
+  ],
+  "close_siblings": [
+   "AO"
+  ]
+ },
+ "RAMP": {
+  "long": "random antiterrorism measures program",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [
+   "SBIR"
+  ],
+  "close_siblings": []
+ },
+ "SOP": {
+  "long": "standard operating procedure",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [
+   "TCLP"
+  ],
+  "close_siblings": []
+ },
+ "IA": {
+  "long": "information assurance",
+  "defs": 2,
+  "mentions": 6,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "IT": {
+  "long": "information technology",
+  "defs": 2,
+  "mentions": 158,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "PCPI": {
+  "long": "potential critical program information",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "CDI",
+   "CUI",
+   "CPI"
+  ],
+  "close_siblings": [
+   "CDI",
+   "CUI",
+   "CPI"
+  ]
+ },
+ "CPI": {
+  "long": "critical program information",
+  "defs": 1,
+  "mentions": 35,
+  "siblings": [
+   "CDI",
+   "CUI",
+   "PCPI"
+  ],
+  "close_siblings": [
+   "CDI",
+   "CUI",
+   "PCPI"
+  ]
+ },
+ "MSDS": {
+  "long": "material safety data sheets",
+  "defs": 1,
+  "mentions": 3,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "HRPO": {
+  "long": "human research protections office",
+  "defs": 2,
+  "mentions": 4,
+  "siblings": [
+   "SHPO"
+  ],
+  "close_siblings": [
+   "SHPO"
+  ]
+ },
+ "CDC": {
+  "long": "control and prevention",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "APHIS": {
+  "long": "animal and plant health inspection services",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "HHS"
+  ],
+  "close_siblings": [
+   "HHS"
+  ]
+ },
+ "DCMA": {
+  "long": "defense contract management agency",
+  "defs": 1,
+  "mentions": 5,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "CAGE": {
+  "long": "commercial and government entity",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "WF10": {
+  "long": "work for rapid",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "USG": {
+  "long": "united states government",
+  "defs": 1,
+  "mentions": 21,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "HHS": {
+  "long": "health and human services",
+  "defs": 1,
+  "mentions": 4,
+  "siblings": [
+   "APHIS"
+  ],
+  "close_siblings": [
+   "APHIS"
+  ]
+ },
+ "OWS": {
+  "long": "of operation warp speed",
+  "defs": 1,
+  "mentions": 4,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "EUA": {
+  "long": "emergency use authorization",
+  "defs": 2,
+  "mentions": 11,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "DSCA": {
+  "long": "drug supply chain security act",
+  "defs": 1,
+  "mentions": 3,
+  "siblings": [
+   "RCRA",
+   "NDAA",
+   "FOIA",
+   "TSA",
+   "PHSA"
+  ],
+  "close_siblings": [
+   "RCRA",
+   "NDAA",
+   "TSA",
+   "PHSA"
+  ]
+ },
+ "BLA": {
+  "long": "biologics license application",
+  "defs": 2,
+  "mentions": 19,
+  "siblings": [
+   "NDA",
+   "PMA"
+  ],
+  "close_siblings": []
+ },
+ "CMO": {
+  "long": "contract manufacturing organization",
+  "defs": 1,
+  "mentions": 16,
+  "siblings": [
+   "CRO"
+  ],
+  "close_siblings": [
+   "CRO"
+  ]
+ },
+ "WBS": {
+  "long": "work breakdown structure",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "IMS": {
+  "long": "integrated master schedule",
+  "defs": 1,
+  "mentions": 4,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "VMI": {
+  "long": "vendor managed inventory",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "CSR": {
+  "long": "clinical study report",
+  "defs": 1,
+  "mentions": 3,
+  "siblings": [
+   "FTR",
+   "ICSRs"
+  ],
+  "close_siblings": [
+   "ICSRs"
+  ]
+ },
+ "CRO": {
+  "long": "clinical research organization",
+  "defs": 1,
+  "mentions": 7,
+  "siblings": [
+   "CMO"
+  ],
+  "close_siblings": [
+   "CMO"
+  ]
+ },
+ "RSA": {
+  "long": "republic of south africa",
+  "defs": 1,
+  "mentions": 38,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "TBD": {
+  "long": "tcid50 or fluorescence readout",
+  "defs": 1,
+  "mentions": 9,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "RNA": {
+  "long": "ribonucleic acid",
+  "defs": 1,
+  "mentions": 8,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "CMC": {
+  "long": "controls",
+  "defs": 1,
+  "mentions": 12,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "IDE": {
+  "long": "investigational device exemption",
+  "defs": 1,
+  "mentions": 4,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "NDA": {
+  "long": "new drug application",
+  "defs": 1,
+  "mentions": 4,
+  "siblings": [
+   "BLA",
+   "PMA"
+  ],
+  "close_siblings": []
+ },
+ "PMA": {
+  "long": "premarket approval application",
+  "defs": 1,
+  "mentions": 3,
+  "siblings": [
+   "BLA",
+   "NDA"
+  ],
+  "close_siblings": []
+ },
+ "PHSA": {
+  "long": "public health service act",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [
+   "RCRA",
+   "NDAA",
+   "FOIA",
+   "TSA",
+   "DSCA"
+  ],
+  "close_siblings": [
+   "TSA",
+   "DSCA"
+  ]
+ },
+ "KID": {
+  "long": "key information document",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "PCT": {
+  "long": "patent cooperation treaty",
+  "defs": 1,
+  "mentions": 19,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "GCP": {
+  "long": "good clinical practices",
+  "defs": 1,
+  "mentions": 20,
+  "siblings": [
+   "GLP",
+   "GMP"
+  ],
+  "close_siblings": [
+   "GLP",
+   "GMP"
+  ]
+ },
+ "GLP": {
+  "long": "good laboratory practices",
+  "defs": 1,
+  "mentions": 46,
+  "siblings": [
+   "GCP",
+   "GMP"
+  ],
+  "close_siblings": [
+   "GCP",
+   "GMP"
+  ]
+ },
+ "GMP": {
+  "long": "good manufacturing practices",
+  "defs": 1,
+  "mentions": 26,
+  "siblings": [
+   "GCP",
+   "GLP"
+  ],
+  "close_siblings": [
+   "GCP",
+   "GLP"
+  ]
+ },
+ "ICSRs": {
+  "long": "individual case safety report",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "FTR",
+   "CSR"
+  ],
+  "close_siblings": [
+   "CSR"
+  ]
+ },
+ "CSRs": {
+  "long": "clinical study reports",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "US": {
+  "long": "units novacopper",
+  "defs": 1,
+  "mentions": 378,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "TCR": {
+  "long": "t-cell receptor",
+  "defs": 1,
+  "mentions": 14,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "DMFs": {
+  "long": "drug master files",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "RSF": {
+  "long": "rentable space",
+  "defs": 1,
+  "mentions": 10,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "RENTABLE": {
+  "long": "rate per year",
+  "defs": 1,
+  "mentions": 4,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "TCLP": {
+  "long": "toxicity characteristic leaching procedure",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "SOP"
+  ],
+  "close_siblings": []
+ },
+ "VAV": {
+  "long": "variable-air-volume",
+  "defs": 1,
+  "mentions": 6,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "EMS": {
+  "long": "energy management system",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "LPDES"
+  ],
+  "close_siblings": [
+   "LPDES"
+  ]
+ },
+ "FPM": {
+  "long": "feet per minute",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "CRI": {
+  "long": "carpet and rug institute",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "ANSI"
+  ],
+  "close_siblings": []
+ },
+ "SORE": {
+  "long": "small off-road engines or equipment",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "PFASs": {
+  "long": "perfluoroalkyl substances",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "FINRA": {
+  "long": "financial industry regulatory authority",
+  "defs": 1,
+  "mentions": 32,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "UK": {
+  "long": "utc",
+  "defs": 3,
+  "mentions": 345,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "AILP": {
+  "long": "altalink",
+  "defs": 136,
+  "mentions": 136,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "IASB": {
+  "long": "international accounting standards board",
+  "defs": 1,
+  "mentions": 5,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "FcyRIIb": {
+  "long": "fc gamma receptor iib",
+  "defs": 2,
+  "mentions": 2,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "ABL": {
+  "long": "agreement",
+  "defs": 9,
+  "mentions": 113,
+  "siblings": [
+   "OTA",
+   "PA"
+  ],
+  "close_siblings": []
+ }
+}

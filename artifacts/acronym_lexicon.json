@@ -1,0 +1,2782 @@
+{
+ "BCC": {
+  "long": "basal cell carcinoma",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "ACC",
+   "CSCC",
+   "ESCC",
+   "SCC",
+   "NPC",
+   "HGSC",
+   "RCC",
+   "RMC",
+   "IDC",
+   "PTC",
+   "FTC",
+   "HCC",
+   "FLHC",
+   "SISCCA"
+  ],
+  "close_siblings": []
+ },
+ "UV": {
+  "long": "ultraviolet",
+  "defs": 2,
+  "mentions": 7,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "DHEA": {
+  "long": "dehydroepiandrosterone",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "ACC": {
+  "long": "adrenocortical carcinoma",
+  "defs": 3,
+  "mentions": 3,
+  "siblings": [
+   "BCC",
+   "CSCC",
+   "ESCC",
+   "SCC",
+   "NPC",
+   "HGSC",
+   "RCC",
+   "RMC",
+   "IDC",
+   "PTC",
+   "FTC",
+   "HCC",
+   "FLHC",
+   "SISCCA"
+  ],
+  "close_siblings": [
+   "SISCCA"
+  ]
+ },
+ "FAP": {
+  "long": "familial adenomatous polyposis",
+  "defs": 4,
+  "mentions": 9,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "VHL": {
+  "long": "von hippel-lindau syndrome",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "MDS",
+   "HBOC",
+   "PHTS"
+  ],
+  "close_siblings": []
+ },
+ "MRI": {
+  "long": "magnetic resonance imaging",
+  "defs": 17,
+  "mentions": 213,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "PET": {
+  "long": "positron emission tomography",
+  "defs": 16,
+  "mentions": 176,
+  "siblings": [
+   "CT"
+  ],
+  "close_siblings": []
+ },
+ "SSTR": {
+  "long": "scan a somatostatin receptor",
+  "defs": 1,
+  "mentions": 3,
+  "siblings": [
+   "EGFR",
+   "ER",
+   "PR",
+   "HR"
+  ],
+  "close_siblings": []
+ },
+ "CSCC": {
+  "long": "cutaneous squamous cell carcinoma",
+  "defs": 3,
+  "mentions": 57,
+  "siblings": [
+   "BCC",
+   "ACC",
+   "ESCC",
+   "SCC",
+   "NPC",
+   "HGSC",
+   "RCC",
+   "RMC",
+   "IDC",
+   "PTC",
+   "FTC",
+   "HCC",
+   "FLHC",
+   "SISCCA"
+  ],
+  "close_siblings": [
+   "ESCC",
+   "SCC",
+   "HGSC",
+   "SISCCA"
+  ]
+ },
+ "XP": {
+  "long": "xeroderma pigmentosum",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "RDEB": {
+  "long": "recessive dystrophic epidermolysis bullosa",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "HIV": {
+  "long": "human immunodeficiency virus",
+  "defs": 6,
+  "mentions": 22,
+  "siblings": [
+   "EBV"
+  ],
+  "close_siblings": []
+ },
+ "CT": {
+  "long": "computed tomography",
+  "defs": 9,
+  "mentions": 240,
+  "siblings": [
+   "PET"
+  ],
+  "close_siblings": []
+ },
+ "PDT": {
+  "long": "photodynamic therapy",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [
+   "RT",
+   "EBRT",
+   "SBRT",
+   "HRT",
+   "ADT",
+   "WBRT",
+   "IMRT",
+   "MHT",
+   "ISRT"
+  ],
+  "close_siblings": [
+   "ADT"
+  ]
+ },
+ "SLNB": {
+  "long": "sentinel lymph node biopsy",
+  "defs": 3,
+  "mentions": 6,
+  "siblings": [
+   "FNB",
+   "CNB",
+   "CB",
+   "VACB",
+   "SNLB"
+  ],
+  "close_siblings": [
+   "FNB",
+   "CNB",
+   "SNLB"
+  ]
+ },
+ "RT": {
+  "long": "radiation therapy",
+  "defs": 4,
+  "mentions": 4,
+  "siblings": [
+   "PDT",
+   "EBRT",
+   "SBRT",
+   "HRT",
+   "ADT",
+   "WBRT",
+   "IMRT",
+   "MHT",
+   "ISRT"
+  ],
+  "close_siblings": [
+   "EBRT",
+   "SBRT",
+   "HRT",
+   "WBRT",
+   "IMRT",
+   "ISRT"
+  ]
+ },
+ "EBRT": {
+  "long": "external beam radiation therapy",
+  "defs": 12,
+  "mentions": 47,
+  "siblings": [
+   "PDT",
+   "RT",
+   "SBRT",
+   "HRT",
+   "ADT",
+   "WBRT",
+   "IMRT",
+   "MHT",
+   "ISRT"
+  ],
+  "close_siblings": [
+   "RT",
+   "SBRT",
+   "HRT",
+   "WBRT",
+   "IMRT",
+   "ISRT"
+  ]
+ },
+ "EGFR": {
+  "long": "epidermal growth factor receptor",
+  "defs": 1,
+  "mentions": 4,
+  "siblings": [
+   "SSTR",
+   "ER",
+   "PR",
+   "HR"
+  ],
+  "close_siblings": [
+   "ER"
+  ]
+ },
+ "FDA": {
+  "long": "food and drug administration",
+  "defs": 5,
+  "mentions": 20,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "NCI": {
+  "long": "national cancer institute",
+  "defs": 7,
+  "mentions": 13,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "NLM": {
+  "long": "national library of medicine",
+  "defs": 7,
+  "mentions": 7,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "CIS": {
+  "long": "cancer information service",
+  "defs": 7,
+  "mentions": 7,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "FNA": {
+  "long": "fine-needle aspiration",
+  "defs": 8,
+  "mentions": 12,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "SBRT": {
+  "long": "stereotactic body radiation therapy",
+  "defs": 4,
+  "mentions": 4,
+  "siblings": [
+   "PDT",
+   "RT",
+   "EBRT",
+   "HRT",
+   "ADT",
+   "WBRT",
+   "IMRT",
+   "MHT",
+   "ISRT"
+  ],
+  "close_siblings": [
+   "RT",
+   "EBRT",
+   "HRT",
+   "WBRT",
+   "IMRT",
+   "ISRT"
+  ]
+ },
+ "CML": {
+  "long": "chronic myeloid leukemia",
+  "defs": 6,
+  "mentions": 54,
+  "siblings": [
+   "AML",
+   "APL",
+   "ALL",
+   "CLL"
+  ],
+  "close_siblings": [
+   "AML",
+   "CLL"
+  ]
+ },
+ "RBCs": {
+  "long": "red blood cells",
+  "defs": 7,
+  "mentions": 14,
+  "siblings": [
+   "WBCs",
+   "ITCs"
+  ],
+  "close_siblings": [
+   "WBCs",
+   "ITCs"
+  ]
+ },
+ "WBCs": {
+  "long": "white blood cells",
+  "defs": 7,
+  "mentions": 16,
+  "siblings": [
+   "RBCs",
+   "ITCs"
+  ],
+  "close_siblings": [
+   "RBCs",
+   "ITCs"
+  ]
+ },
+ "PLTs": {
+  "long": "platelets",
+  "defs": 9,
+  "mentions": 16,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "PCP": {
+  "long": "primary care physician",
+  "defs": 19,
+  "mentions": 30,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "NSCLC": {
+  "long": "non-small cell lung cancer",
+  "defs": 5,
+  "mentions": 24,
+  "siblings": [
+   "SCLC",
+   "AJCC",
+   "MBC",
+   "IBC"
+  ],
+  "close_siblings": [
+   "SCLC"
+  ]
+ },
+ "SCLC": {
+  "long": "small cell lung cancer",
+  "defs": 2,
+  "mentions": 18,
+  "siblings": [
+   "NSCLC",
+   "AJCC",
+   "MBC",
+   "IBC"
+  ],
+  "close_siblings": [
+   "NSCLC"
+  ]
+ },
+ "HCP": {
+  "long": "health care provider",
+  "defs": 5,
+  "mentions": 10,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "GI": {
+  "long": "gastrointestinal",
+  "defs": 3,
+  "mentions": 5,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "EGJ": {
+  "long": "esophagogastric junction",
+  "defs": 2,
+  "mentions": 3,
+  "siblings": [
+   "GEJ"
+  ],
+  "close_siblings": [
+   "GEJ"
+  ]
+ },
+ "GEJ": {
+  "long": "gastroesophageal junction",
+  "defs": 2,
+  "mentions": 2,
+  "siblings": [
+   "EGJ"
+  ],
+  "close_siblings": [
+   "EGJ"
+  ]
+ },
+ "ESCC": {
+  "long": "esophageal squamous cell carcinoma",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "BCC",
+   "ACC",
+   "CSCC",
+   "SCC",
+   "NPC",
+   "HGSC",
+   "RCC",
+   "RMC",
+   "IDC",
+   "PTC",
+   "FTC",
+   "HCC",
+   "FLHC",
+   "SISCCA"
+  ],
+  "close_siblings": [
+   "CSCC",
+   "SCC",
+   "HGSC",
+   "SISCCA"
+  ]
+ },
+ "SCC": {
+  "long": "squamous cell carcinoma",
+  "defs": 7,
+  "mentions": 10,
+  "siblings": [
+   "BCC",
+   "ACC",
+   "CSCC",
+   "ESCC",
+   "NPC",
+   "HGSC",
+   "RCC",
+   "RMC",
+   "IDC",
+   "PTC",
+   "FTC",
+   "HCC",
+   "FLHC",
+   "SISCCA"
+  ],
+  "close_siblings": [
+   "CSCC",
+   "ESCC",
+   "HGSC",
+   "SISCCA"
+  ]
+ },
+ "EAC": {
+  "long": "esophageal adenocarcinoma",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "PDAC"
+  ],
+  "close_siblings": [
+   "PDAC"
+  ]
+ },
+ "BE": {
+  "long": "barrett esophagus",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "CHL": {
+  "long": "classic hodgkin lymphoma",
+  "defs": 3,
+  "mentions": 7,
+  "siblings": [
+   "NLPHL",
+   "DLBCL",
+   "FL",
+   "NHL",
+   "BL",
+   "MGZL",
+   "PMBL",
+   "HL",
+   "SLL",
+   "CBCL",
+   "PCL",
+   "CTCL",
+   "PCMZL",
+   "PCFCL"
+  ],
+  "close_siblings": [
+   "NLPHL",
+   "DLBCL",
+   "NHL",
+   "HL",
+   "CBCL",
+   "PCL",
+   "CTCL",
+   "PCMZL",
+   "PCFCL"
+  ]
+ },
+ "NLPHL": {
+  "long": "nodular lymphocyte-predominant hodgkin lymphoma",
+  "defs": 1,
+  "mentions": 3,
+  "siblings": [
+   "CHL",
+   "DLBCL",
+   "FL",
+   "NHL",
+   "BL",
+   "MGZL",
+   "PMBL",
+   "HL",
+   "SLL",
+   "CBCL",
+   "PCL",
+   "CTCL",
+   "PCMZL",
+   "PCFCL"
+  ],
+  "close_siblings": [
+   "CHL",
+   "NHL",
+   "PMBL",
+   "HL",
+   "PCL",
+   "PCMZL",
+   "PCFCL"
+  ]
+ },
+ "DLBCL": {
+  "long": "diffuse large b-cell lymphoma",
+  "defs": 4,
+  "mentions": 11,
+  "siblings": [
+   "CHL",
+   "NLPHL",
+   "FL",
+   "NHL",
+   "BL",
+   "MGZL",
+   "PMBL",
+   "HL",
+   "SLL",
+   "CBCL",
+   "PCL",
+   "CTCL",
+   "PCMZL",
+   "PCFCL"
+  ],
+  "close_siblings": [
+   "CHL",
+   "BL",
+   "PMBL",
+   "CBCL",
+   "PCL",
+   "CTCL",
+   "PCMZL",
+   "PCFCL"
+  ]
+ },
+ "FL": {
+  "long": "follicular lymphoma",
+  "defs": 6,
+  "mentions": 47,
+  "siblings": [
+   "CHL",
+   "NLPHL",
+   "DLBCL",
+   "NHL",
+   "BL",
+   "MGZL",
+   "PMBL",
+   "HL",
+   "SLL",
+   "CBCL",
+   "PCL",
+   "CTCL",
+   "PCMZL",
+   "PCFCL"
+  ],
+  "close_siblings": [
+   "PCFCL"
+  ]
+ },
+ "NHL": {
+  "long": "non-hodgkin lymphoma",
+  "defs": 7,
+  "mentions": 8,
+  "siblings": [
+   "CHL",
+   "NLPHL",
+   "DLBCL",
+   "FL",
+   "BL",
+   "MGZL",
+   "PMBL",
+   "HL",
+   "SLL",
+   "CBCL",
+   "PCL",
+   "CTCL",
+   "PCMZL",
+   "PCFCL"
+  ],
+  "close_siblings": [
+   "CHL",
+   "NLPHL",
+   "HL"
+  ]
+ },
+ "GCs": {
+  "long": "germinal centers",
+  "defs": 2,
+  "mentions": 2,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "NK": {
+  "long": "natural killer",
+  "defs": 5,
+  "mentions": 5,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "BL": {
+  "long": "burkitt lymphoma",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "CHL",
+   "NLPHL",
+   "DLBCL",
+   "FL",
+   "NHL",
+   "MGZL",
+   "PMBL",
+   "HL",
+   "SLL",
+   "CBCL",
+   "PCL",
+   "CTCL",
+   "PCMZL",
+   "PCFCL"
+  ],
+  "close_siblings": [
+   "DLBCL",
+   "PMBL",
+   "CBCL"
+  ]
+ },
+ "WHO5": {
+  "long": "world health organization classification",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [
+   "ICC"
+  ],
+  "close_siblings": []
+ },
+ "ICC": {
+  "long": "international consensus classification",
+  "defs": 1,
+  "mentions": 3,
+  "siblings": [
+   "WHO5"
+  ],
+  "close_siblings": []
+ },
+ "PTFL": {
+  "long": "pediatric-type fl pediatric-type fl",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "OTC": {
+  "long": "over-the-counter",
+  "defs": 15,
+  "mentions": 15,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "DOI": {
+  "long": "depth of invasion",
+  "defs": 2,
+  "mentions": 9,
+  "siblings": [
+   "LVSI"
+  ],
+  "close_siblings": []
+ },
+ "NPC": {
+  "long": "nasopharyngeal carcinoma",
+  "defs": 8,
+  "mentions": 14,
+  "siblings": [
+   "BCC",
+   "ACC",
+   "CSCC",
+   "ESCC",
+   "SCC",
+   "HGSC",
+   "RCC",
+   "RMC",
+   "IDC",
+   "PTC",
+   "FTC",
+   "HCC",
+   "FLHC",
+   "SISCCA"
+  ],
+  "close_siblings": [
+   "PTC"
+  ]
+ },
+ "EUA": {
+  "long": "examination under anesthesia",
+  "defs": 2,
+  "mentions": 2,
+  "siblings": [
+   "EUAs"
+  ],
+  "close_siblings": [
+   "EUAs"
+  ]
+ },
+ "PS": {
+  "long": "performance status",
+  "defs": 7,
+  "mentions": 42,
+  "siblings": [
+   "KPS"
+  ],
+  "close_siblings": [
+   "KPS"
+  ]
+ },
+ "ECOG": {
+  "long": "eastern cooperative oncology group",
+  "defs": 5,
+  "mentions": 9,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "IUDs": {
+  "long": "intrauterine devices",
+  "defs": 5,
+  "mentions": 7,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "FDG": {
+  "long": "fluorodeoxyglucose",
+  "defs": 8,
+  "mentions": 35,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "US": {
+  "long": "ultrasound ultrasound",
+  "defs": 6,
+  "mentions": 7,
+  "siblings": [
+   "EUS",
+   "TRUS"
+  ],
+  "close_siblings": [
+   "EUS",
+   "TRUS"
+  ]
+ },
+ "FNB": {
+  "long": "fine-needle biopsy",
+  "defs": 5,
+  "mentions": 5,
+  "siblings": [
+   "SLNB",
+   "CNB",
+   "CB",
+   "VACB",
+   "SNLB"
+  ],
+  "close_siblings": [
+   "SLNB",
+   "CNB",
+   "SNLB"
+  ]
+ },
+ "CNB": {
+  "long": "core needle biopsy",
+  "defs": 4,
+  "mentions": 4,
+  "siblings": [
+   "SLNB",
+   "FNB",
+   "CB",
+   "VACB",
+   "SNLB"
+  ],
+  "close_siblings": [
+   "SLNB",
+   "FNB",
+   "CB",
+   "VACB",
+   "SNLB"
+  ]
+ },
+ "DNA": {
+  "long": "deoxyribonucleic acid",
+  "defs": 3,
+  "mentions": 86,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "MMR": {
+  "long": "mismatch repair",
+  "defs": 12,
+  "mentions": 14,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "MSI": {
+  "long": "microsatellite instability",
+  "defs": 9,
+  "mentions": 34,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "CPS": {
+  "long": "combined positive score",
+  "defs": 2,
+  "mentions": 4,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "AJCC": {
+  "long": "american joint committee on cancer",
+  "defs": 7,
+  "mentions": 12,
+  "siblings": [
+   "NSCLC",
+   "SCLC",
+   "MBC",
+   "IBC"
+  ],
+  "close_siblings": []
+ },
+ "AML": {
+  "long": "acute myeloid leukemia",
+  "defs": 10,
+  "mentions": 139,
+  "siblings": [
+   "CML",
+   "APL",
+   "ALL",
+   "CLL"
+  ],
+  "close_siblings": [
+   "CML",
+   "APL",
+   "ALL"
+  ]
+ },
+ "APL": {
+  "long": "acute promyelocytic leukemia",
+  "defs": 2,
+  "mentions": 6,
+  "siblings": [
+   "CML",
+   "AML",
+   "ALL",
+   "CLL"
+  ],
+  "close_siblings": [
+   "AML",
+   "ALL"
+  ]
+ },
+ "BPDCN": {
+  "long": "blastic plasmacytoid dendritic cell neoplasm",
+  "defs": 4,
+  "mentions": 8,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "CBC": {
+  "long": "complete blood count",
+  "defs": 17,
+  "mentions": 23,
+  "siblings": [
+   "ANC"
+  ],
+  "close_siblings": []
+ },
+ "CMP": {
+  "long": "comprehensive metabolic panel",
+  "defs": 10,
+  "mentions": 13,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "LDH": {
+  "long": "lactate dehydrogenase",
+  "defs": 7,
+  "mentions": 16,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "HLA": {
+  "long": "human leukocyte antigen",
+  "defs": 4,
+  "mentions": 12,
+  "siblings": [
+   "CEA",
+   "PSA",
+   "PSMA"
+  ],
+  "close_siblings": []
+ },
+ "CNS": {
+  "long": "central nervous system",
+  "defs": 9,
+  "mentions": 118,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "LP": {
+  "long": "lumbar puncture",
+  "defs": 4,
+  "mentions": 4,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "ANC": {
+  "long": "an absolute neutrophil count",
+  "defs": 2,
+  "mentions": 2,
+  "siblings": [
+   "CBC"
+  ],
+  "close_siblings": []
+ },
+ "BUN": {
+  "long": "blood urea nitrogen",
+  "defs": 4,
+  "mentions": 6,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "LFTs": {
+  "long": "liver function tests",
+  "defs": 4,
+  "mentions": 4,
+  "siblings": [
+   "PFTs"
+  ],
+  "close_siblings": [
+   "PFTs"
+  ]
+ },
+ "RBC": {
+  "long": "red blood cell",
+  "defs": 2,
+  "mentions": 2,
+  "siblings": [
+   "WBC"
+  ],
+  "close_siblings": [
+   "WBC"
+  ]
+ },
+ "WBC": {
+  "long": "white blood cell",
+  "defs": 2,
+  "mentions": 2,
+  "siblings": [
+   "RBC"
+  ],
+  "close_siblings": [
+   "RBC"
+  ]
+ },
+ "DIC": {
+  "long": "disseminated intravascular coagulation",
+  "defs": 2,
+  "mentions": 2,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "HCT": {
+  "long": "hematopoietic cell transplant",
+  "defs": 2,
+  "mentions": 2,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "KPS": {
+  "long": "karnofsky performance status",
+  "defs": 3,
+  "mentions": 3,
+  "siblings": [
+   "PS"
+  ],
+  "close_siblings": [
+   "PS"
+  ]
+ },
+ "IHC": {
+  "long": "immunohistochemistry immunohistochemistry",
+  "defs": 5,
+  "mentions": 11,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "FISH": {
+  "long": "fluorescence in situ hybridization",
+  "defs": 6,
+  "mentions": 12,
+  "siblings": [
+   "ISH"
+  ],
+  "close_siblings": [
+   "ISH"
+  ]
+ },
+ "NGS": {
+  "long": "next-generation sequencing next-generation sequencing",
+  "defs": 10,
+  "mentions": 17,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "PCR": {
+  "long": "polymerase chain reaction",
+  "defs": 7,
+  "mentions": 21,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "MDT": {
+  "long": "multidisciplinary team",
+  "defs": 3,
+  "mentions": 6,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "HiDAC": {
+  "long": "high",
+  "defs": 2,
+  "mentions": 2,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "LDAC": {
+  "long": "low",
+  "defs": 2,
+  "mentions": 2,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "HMAs": {
+  "long": "hypomethylating agents",
+  "defs": 2,
+  "mentions": 4,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "GO": {
+  "long": "gemtuzumab ozogamicin",
+  "defs": 4,
+  "mentions": 6,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "CBF": {
+  "long": "core binding factor",
+  "defs": 2,
+  "mentions": 4,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "HGSC": {
+  "long": "high-grade serous carcinoma",
+  "defs": 2,
+  "mentions": 2,
+  "siblings": [
+   "BCC",
+   "ACC",
+   "CSCC",
+   "ESCC",
+   "SCC",
+   "NPC",
+   "RCC",
+   "RMC",
+   "IDC",
+   "PTC",
+   "FTC",
+   "HCC",
+   "FLHC",
+   "SISCCA"
+  ],
+  "close_siblings": [
+   "CSCC",
+   "ESCC",
+   "SCC",
+   "HCC",
+   "FLHC",
+   "SISCCA"
+  ]
+ },
+ "LCOCs": {
+  "long": "less common ovarian cancers",
+  "defs": 2,
+  "mentions": 2,
+  "siblings": [
+   "IBCs"
+  ],
+  "close_siblings": [
+   "IBCs"
+  ]
+ },
+ "LCOHs": {
+  "long": "less common ovarian histologies",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "AFP": {
+  "long": "alpha-fetoprotein",
+  "defs": 2,
+  "mentions": 7,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "CEA": {
+  "long": "carcinoembryonic antigen",
+  "defs": 6,
+  "mentions": 15,
+  "siblings": [
+   "HLA",
+   "PSA",
+   "PSMA"
+  ],
+  "close_siblings": []
+ },
+ "HRD": {
+  "long": "homologous recombination deficiency",
+  "defs": 3,
+  "mentions": 8,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "TMB": {
+  "long": "tumor mutational burden",
+  "defs": 3,
+  "mentions": 15,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "BSO": {
+  "long": "bilateral salpingooophorectomy",
+  "defs": 1,
+  "mentions": 6,
+  "siblings": [
+   "USO"
+  ],
+  "close_siblings": [
+   "USO"
+  ]
+ },
+ "USO": {
+  "long": "unilateral salpingooophorectomy",
+  "defs": 1,
+  "mentions": 3,
+  "siblings": [
+   "BSO"
+  ],
+  "close_siblings": [
+   "BSO"
+  ]
+ },
+ "IVF": {
+  "long": "is in vitro fertilization",
+  "defs": 1,
+  "mentions": 3,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "HRT": {
+  "long": "hormone replacement therapy",
+  "defs": 1,
+  "mentions": 3,
+  "siblings": [
+   "PDT",
+   "RT",
+   "EBRT",
+   "SBRT",
+   "ADT",
+   "WBRT",
+   "IMRT",
+   "MHT",
+   "ISRT"
+  ],
+  "close_siblings": [
+   "RT",
+   "EBRT",
+   "SBRT",
+   "WBRT",
+   "IMRT",
+   "MHT",
+   "ISRT"
+  ]
+ },
+ "DVT": {
+  "long": "deep vein thrombosis",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "ICS": {
+  "long": "interval cytoreductive surgery",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [
+   "TAMIS"
+  ],
+  "close_siblings": [
+   "TAMIS"
+  ]
+ },
+ "HIPEC": {
+  "long": "hyperthermic intraperitoneal chemotherapy",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "FIGO": {
+  "long": "federation of gynecology and obstetrics",
+  "defs": 2,
+  "mentions": 8,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "IP": {
+  "long": "is called intraperitoneal",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "MDS": {
+  "long": "myelodysplastic syndrome",
+  "defs": 2,
+  "mentions": 3,
+  "siblings": [
+   "VHL",
+   "HBOC",
+   "PHTS"
+  ],
+  "close_siblings": []
+ },
+ "PARPi": {
+  "long": "parp inhibitors",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "AIs"
+  ],
+  "close_siblings": []
+ },
+ "ADC": {
+  "long": "antibody drug conjugate",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "SCCs": {
+  "long": "squamous cell carcinomas",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "HPV": {
+  "long": "human papillomavirus",
+  "defs": 9,
+  "mentions": 86,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "HBV": {
+  "long": "hepatitis b",
+  "defs": 3,
+  "mentions": 6,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "HCV": {
+  "long": "hepatitis c",
+  "defs": 2,
+  "mentions": 3,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "PFTs": {
+  "long": "pulmonary function tests",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "LFTs"
+  ],
+  "close_siblings": [
+   "LFTs"
+  ]
+ },
+ "ALL": {
+  "long": "acute lymphoblastic leukemia",
+  "defs": 10,
+  "mentions": 134,
+  "siblings": [
+   "CML",
+   "AML",
+   "APL",
+   "CLL"
+  ],
+  "close_siblings": [
+   "AML",
+   "APL"
+  ]
+ },
+ "AYAs": {
+  "long": "adolescents and young adults",
+  "defs": 2,
+  "mentions": 10,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "MSS": {
+  "long": "microsatellite stable",
+  "defs": 4,
+  "mentions": 6,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "EUS": {
+  "long": "endorectal ultrasound",
+  "defs": 2,
+  "mentions": 3,
+  "siblings": [
+   "US",
+   "TRUS"
+  ],
+  "close_siblings": [
+   "US",
+   "TRUS"
+  ]
+ },
+ "POI": {
+  "long": "premature ovarian insufficiency",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "ESD": {
+  "long": "endoscopic submucosal dissection",
+  "defs": 1,
+  "mentions": 4,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "EMR": {
+  "long": "endoscopic mucosal resection",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "LAR",
+   "APR"
+  ],
+  "close_siblings": []
+ },
+ "TEM": {
+  "long": "transanal endoscopic microsurgery",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "TAMIS": {
+  "long": "transanal minimally invasive surgery",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "ICS"
+  ],
+  "close_siblings": [
+   "ICS"
+  ]
+ },
+ "LAR": {
+  "long": "low anterior resection",
+  "defs": 2,
+  "mentions": 3,
+  "siblings": [
+   "EMR",
+   "APR"
+  ],
+  "close_siblings": [
+   "APR"
+  ]
+ },
+ "APR": {
+  "long": "abdominoperineal resection",
+  "defs": 6,
+  "mentions": 20,
+  "siblings": [
+   "EMR",
+   "LAR"
+  ],
+  "close_siblings": [
+   "LAR"
+  ]
+ },
+ "RCC": {
+  "long": "renal cell carcinoma",
+  "defs": 3,
+  "mentions": 30,
+  "siblings": [
+   "BCC",
+   "ACC",
+   "CSCC",
+   "ESCC",
+   "SCC",
+   "NPC",
+   "HGSC",
+   "RMC",
+   "IDC",
+   "PTC",
+   "FTC",
+   "HCC",
+   "FLHC",
+   "SISCCA"
+  ],
+  "close_siblings": [
+   "RMC"
+  ]
+ },
+ "WT": {
+  "long": "wilms tumor",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "TURBT"
+  ],
+  "close_siblings": []
+ },
+ "RMC": {
+  "long": "renal medullary carcinoma",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "BCC",
+   "ACC",
+   "CSCC",
+   "ESCC",
+   "SCC",
+   "NPC",
+   "HGSC",
+   "RCC",
+   "IDC",
+   "PTC",
+   "FTC",
+   "HCC",
+   "FLHC",
+   "SISCCA"
+  ],
+  "close_siblings": [
+   "RCC"
+  ]
+ },
+ "AYA": {
+  "long": "adolescent and young adult",
+  "defs": 2,
+  "mentions": 4,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "PDAC": {
+  "long": "pancreatic ductal adenocarcinoma",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "EAC"
+  ],
+  "close_siblings": [
+   "EAC"
+  ]
+ },
+ "HBOC": {
+  "long": "hereditary breast-ovarian cancer syndrome",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "VHL",
+   "MDS",
+   "PHTS"
+  ],
+  "close_siblings": []
+ },
+ "FAMMM": {
+  "long": "familial atypical multiple mole melanoma",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "PSA": {
+  "long": "prostate-specific antigen",
+  "defs": 5,
+  "mentions": 78,
+  "siblings": [
+   "HLA",
+   "CEA",
+   "PSMA"
+  ],
+  "close_siblings": [
+   "PSMA"
+  ]
+ },
+ "PSMA": {
+  "long": "protein called prostatespecific membrane antigen",
+  "defs": 2,
+  "mentions": 12,
+  "siblings": [
+   "HLA",
+   "CEA",
+   "PSA"
+  ],
+  "close_siblings": [
+   "PSA"
+  ]
+ },
+ "TRUS": {
+  "long": "this is called transrectal ultrasound",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [
+   "US",
+   "EUS"
+  ],
+  "close_siblings": [
+   "US",
+   "EUS"
+  ]
+ },
+ "ADT": {
+  "long": "androgen deprivation therapy",
+  "defs": 2,
+  "mentions": 5,
+  "siblings": [
+   "PDT",
+   "RT",
+   "EBRT",
+   "SBRT",
+   "HRT",
+   "WBRT",
+   "IMRT",
+   "MHT",
+   "ISRT"
+  ],
+  "close_siblings": [
+   "PDT"
+  ]
+ },
+ "LHRH": {
+  "long": "luteinizing hormone-releasing hormone",
+  "defs": 2,
+  "mentions": 15,
+  "siblings": [
+   "GnRH",
+   "TSH"
+  ],
+  "close_siblings": [
+   "GnRH"
+  ]
+ },
+ "NAC": {
+  "long": "nipple-areola complex",
+  "defs": 4,
+  "mentions": 4,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "ALNs": {
+  "long": "are called axillary lymph nodes",
+  "defs": 5,
+  "mentions": 5,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "TDLUs": {
+  "long": "the terminal duct lobular units",
+  "defs": 4,
+  "mentions": 4,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "MBC": {
+  "long": "metastatic breast cancer",
+  "defs": 3,
+  "mentions": 5,
+  "siblings": [
+   "NSCLC",
+   "SCLC",
+   "AJCC",
+   "IBC"
+  ],
+  "close_siblings": [
+   "IBC"
+  ]
+ },
+ "DCIS": {
+  "long": "ductal carcinoma in situ",
+  "defs": 6,
+  "mentions": 13,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "HCPs": {
+  "long": "health care providers",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "APPs"
+  ],
+  "close_siblings": [
+   "APPs"
+  ]
+ },
+ "IBC": {
+  "long": "inflammatory breast cancer",
+  "defs": 4,
+  "mentions": 12,
+  "siblings": [
+   "NSCLC",
+   "SCLC",
+   "AJCC",
+   "MBC"
+  ],
+  "close_siblings": [
+   "MBC"
+  ]
+ },
+ "IDC": {
+  "long": "invasive ductal carcinoma",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "BCC",
+   "ACC",
+   "CSCC",
+   "ESCC",
+   "SCC",
+   "NPC",
+   "HGSC",
+   "RCC",
+   "RMC",
+   "PTC",
+   "FTC",
+   "HCC",
+   "FLHC",
+   "SISCCA"
+  ],
+  "close_siblings": [
+   "SISCCA"
+  ]
+ },
+ "IBCs": {
+  "long": "inflammatory breast cancers",
+  "defs": 2,
+  "mentions": 2,
+  "siblings": [
+   "LCOCs"
+  ],
+  "close_siblings": [
+   "LCOCs"
+  ]
+ },
+ "ER": {
+  "long": "estrogen receptor",
+  "defs": 7,
+  "mentions": 12,
+  "siblings": [
+   "SSTR",
+   "EGFR",
+   "PR",
+   "HR"
+  ],
+  "close_siblings": [
+   "EGFR"
+  ]
+ },
+ "PR": {
+  "long": "progesterone receptor",
+  "defs": 6,
+  "mentions": 7,
+  "siblings": [
+   "SSTR",
+   "EGFR",
+   "ER",
+   "HR"
+  ],
+  "close_siblings": []
+ },
+ "HR": {
+  "long": "hormone receptor",
+  "defs": 2,
+  "mentions": 6,
+  "siblings": [
+   "SSTR",
+   "EGFR",
+   "ER",
+   "PR"
+  ],
+  "close_siblings": []
+ },
+ "CBE": {
+  "long": "clinical breast exam",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "DRE"
+  ],
+  "close_siblings": []
+ },
+ "ALP": {
+  "long": "alkaline phosphatase alkaline phosphatase",
+  "defs": 2,
+  "mentions": 6,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "CB": {
+  "long": "core biopsy",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "SLNB",
+   "FNB",
+   "CNB",
+   "VACB",
+   "SNLB"
+  ],
+  "close_siblings": [
+   "CNB",
+   "VACB"
+  ]
+ },
+ "VACB": {
+  "long": "vacuum-assisted core biopsy",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "SLNB",
+   "FNB",
+   "CNB",
+   "CB",
+   "SNLB"
+  ],
+  "close_siblings": [
+   "CNB",
+   "CB"
+  ]
+ },
+ "ALN": {
+  "long": "an axillary lymph node",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "SLN"
+  ],
+  "close_siblings": [
+   "SLN"
+  ]
+ },
+ "SLN": {
+  "long": "sentinel lymph node",
+  "defs": 2,
+  "mentions": 2,
+  "siblings": [
+   "ALN"
+  ],
+  "close_siblings": [
+   "ALN"
+  ]
+ },
+ "ISH": {
+  "long": "in situ hybridization",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "FISH"
+  ],
+  "close_siblings": [
+   "FISH"
+  ]
+ },
+ "SNLB": {
+  "long": "sentinel lymph node biopsy",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "SLNB",
+   "FNB",
+   "CNB",
+   "CB",
+   "VACB"
+  ],
+  "close_siblings": [
+   "SLNB",
+   "FNB",
+   "CNB"
+  ]
+ },
+ "ITCs": {
+  "long": "isolated tumor cells",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "RBCs",
+   "WBCs"
+  ],
+  "close_siblings": [
+   "RBCs",
+   "WBCs"
+  ]
+ },
+ "NPs": {
+  "long": "nurse practitioners",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "PAs": {
+  "long": "physician assistants",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "APPs": {
+  "long": "advanced practice providers",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "HCPs"
+  ],
+  "close_siblings": [
+   "HCPs"
+  ]
+ },
+ "RNI": {
+  "long": "regional nodal irradiation",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "WBRT": {
+  "long": "whole-brain radiation therapy",
+  "defs": 3,
+  "mentions": 9,
+  "siblings": [
+   "PDT",
+   "RT",
+   "EBRT",
+   "SBRT",
+   "HRT",
+   "ADT",
+   "IMRT",
+   "MHT",
+   "ISRT"
+  ],
+  "close_siblings": [
+   "RT",
+   "EBRT",
+   "SBRT",
+   "HRT",
+   "IMRT",
+   "ISRT"
+  ]
+ },
+ "MGFs": {
+  "long": "myeloid growth factors",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "ADCs": {
+  "long": "antibody drug conjugates",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "LVEF": {
+  "long": "left ventricular ejection fraction",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "CDK": {
+  "long": "cyclin-dependent kinase",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "GnRH": {
+  "long": "gonadotropin-releasing hormone",
+  "defs": 3,
+  "mentions": 3,
+  "siblings": [
+   "LHRH",
+   "TSH"
+  ],
+  "close_siblings": [
+   "LHRH"
+  ]
+ },
+ "AIs": {
+  "long": "aromatase inhibitors",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "PARPi"
+  ],
+  "close_siblings": []
+ },
+ "SERMs": {
+  "long": "selective estrogen receptor modulators",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "SERDs": {
+  "long": "selective estrogen receptor degraders",
+  "defs": 1,
+  "mentions": 3,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "CSF": {
+  "long": "cerebrospinal fluid",
+  "defs": 4,
+  "mentions": 8,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "EBV": {
+  "long": "epstein-barr virus",
+  "defs": 4,
+  "mentions": 10,
+  "siblings": [
+   "HIV"
+  ],
+  "close_siblings": []
+ },
+ "CIN": {
+  "long": "cervical intraepithelial neoplasia",
+  "defs": 2,
+  "mentions": 7,
+  "siblings": [
+   "MEN",
+   "AIN"
+  ],
+  "close_siblings": [
+   "AIN"
+  ]
+ },
+ "LSIL": {
+  "long": "low-grade squamous intraepithelial lesion",
+  "defs": 3,
+  "mentions": 3,
+  "siblings": [
+   "HSIL"
+  ],
+  "close_siblings": [
+   "HSIL"
+  ]
+ },
+ "HSIL": {
+  "long": "high-grade squamous intraepithelial lesion",
+  "defs": 4,
+  "mentions": 6,
+  "siblings": [
+   "LSIL"
+  ],
+  "close_siblings": [
+   "LSIL"
+  ]
+ },
+ "STI": {
+  "long": "sexually transmitted infection",
+  "defs": 2,
+  "mentions": 2,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "NECC": {
+  "long": "neuroendocrine carcinoma of the cervix",
+  "defs": 4,
+  "mentions": 5,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "CKC": {
+  "long": "called cold knife conization",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "LEEP": {
+  "long": "loop electrosurgical excision procedure",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "EUAs": {
+  "long": "examinations under anesthesia",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "EUA"
+  ],
+  "close_siblings": [
+   "EUA"
+  ]
+ },
+ "IMRT": {
+  "long": "intensity-modulated radiation therapy",
+  "defs": 5,
+  "mentions": 12,
+  "siblings": [
+   "PDT",
+   "RT",
+   "EBRT",
+   "SBRT",
+   "HRT",
+   "ADT",
+   "WBRT",
+   "MHT",
+   "ISRT"
+  ],
+  "close_siblings": [
+   "RT",
+   "EBRT",
+   "SBRT",
+   "HRT",
+   "WBRT",
+   "MHT",
+   "ISRT"
+  ]
+ },
+ "MHT": {
+  "long": "menopausal hormone therapy",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "PDT",
+   "RT",
+   "EBRT",
+   "SBRT",
+   "HRT",
+   "ADT",
+   "WBRT",
+   "IMRT",
+   "ISRT"
+  ],
+  "close_siblings": [
+   "HRT",
+   "IMRT"
+  ]
+ },
+ "HDR": {
+  "long": "high dose-rate",
+  "defs": 1,
+  "mentions": 3,
+  "siblings": [
+   "LDR"
+  ],
+  "close_siblings": [
+   "LDR"
+  ]
+ },
+ "LDR": {
+  "long": "low dose-rate",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "HDR"
+  ],
+  "close_siblings": [
+   "HDR"
+  ]
+ },
+ "LVSI": {
+  "long": "lymphovascular space invasion",
+  "defs": 1,
+  "mentions": 13,
+  "siblings": [
+   "DOI"
+  ],
+  "close_siblings": []
+ },
+ "CGP": {
+  "long": "comprehensive genomic profiling",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "DBWC": {
+  "long": "double-barreled wet colostomy",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "MGZL": {
+  "long": "mediastinal gray zone lymphoma",
+  "defs": 4,
+  "mentions": 6,
+  "siblings": [
+   "CHL",
+   "NLPHL",
+   "DLBCL",
+   "FL",
+   "NHL",
+   "BL",
+   "PMBL",
+   "HL",
+   "SLL",
+   "CBCL",
+   "PCL",
+   "CTCL",
+   "PCMZL",
+   "PCFCL"
+  ],
+  "close_siblings": [
+   "PMBL",
+   "PCMZL"
+  ]
+ },
+ "PMBL": {
+  "long": "primary mediastinal b-cell lymphoma",
+  "defs": 4,
+  "mentions": 5,
+  "siblings": [
+   "CHL",
+   "NLPHL",
+   "DLBCL",
+   "FL",
+   "NHL",
+   "BL",
+   "MGZL",
+   "HL",
+   "SLL",
+   "CBCL",
+   "PCL",
+   "CTCL",
+   "PCMZL",
+   "PCFCL"
+  ],
+  "close_siblings": [
+   "NLPHL",
+   "DLBCL",
+   "BL",
+   "MGZL",
+   "CBCL",
+   "PCL",
+   "PCMZL",
+   "PCFCL"
+  ]
+ },
+ "HL": {
+  "long": "hodgkin lymphoma",
+  "defs": 2,
+  "mentions": 2,
+  "siblings": [
+   "CHL",
+   "NLPHL",
+   "DLBCL",
+   "FL",
+   "NHL",
+   "BL",
+   "MGZL",
+   "PMBL",
+   "SLL",
+   "CBCL",
+   "PCL",
+   "CTCL",
+   "PCMZL",
+   "PCFCL"
+  ],
+  "close_siblings": [
+   "CHL",
+   "NLPHL",
+   "NHL"
+  ]
+ },
+ "ISRT": {
+  "long": "involvedsite radiation therapy",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "PDT",
+   "RT",
+   "EBRT",
+   "SBRT",
+   "HRT",
+   "ADT",
+   "WBRT",
+   "IMRT",
+   "MHT"
+  ],
+  "close_siblings": [
+   "RT",
+   "EBRT",
+   "SBRT",
+   "HRT",
+   "WBRT",
+   "IMRT"
+  ]
+ },
+ "MEN": {
+  "long": "multiple endocrine neoplasia",
+  "defs": 1,
+  "mentions": 3,
+  "siblings": [
+   "CIN",
+   "AIN"
+  ],
+  "close_siblings": []
+ },
+ "PHTS": {
+  "long": "pten hamartoma tumor syndrome",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "VHL",
+   "MDS",
+   "HBOC"
+  ],
+  "close_siblings": []
+ },
+ "TSH": {
+  "long": "thyroid-stimulating hormone",
+  "defs": 6,
+  "mentions": 26,
+  "siblings": [
+   "LHRH",
+   "GnRH"
+  ],
+  "close_siblings": []
+ },
+ "RAI": {
+  "long": "radioactive iodine",
+  "defs": 3,
+  "mentions": 30,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "PTC": {
+  "long": "papillary thyroid carcinoma",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "BCC",
+   "ACC",
+   "CSCC",
+   "ESCC",
+   "SCC",
+   "NPC",
+   "HGSC",
+   "RCC",
+   "RMC",
+   "IDC",
+   "FTC",
+   "HCC",
+   "FLHC",
+   "SISCCA"
+  ],
+  "close_siblings": [
+   "NPC",
+   "FTC"
+  ]
+ },
+ "NIFTP": {
+  "long": "nuclear features",
+  "defs": 1,
+  "mentions": 5,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "FTC": {
+  "long": "follicular thyroid carcinoma",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "BCC",
+   "ACC",
+   "CSCC",
+   "ESCC",
+   "SCC",
+   "NPC",
+   "HGSC",
+   "RCC",
+   "RMC",
+   "IDC",
+   "PTC",
+   "HCC",
+   "FLHC",
+   "SISCCA"
+  ],
+  "close_siblings": [
+   "PTC",
+   "FLHC"
+  ]
+ },
+ "HCC": {
+  "long": "hepatocellular carcinoma",
+  "defs": 3,
+  "mentions": 7,
+  "siblings": [
+   "BCC",
+   "ACC",
+   "CSCC",
+   "ESCC",
+   "SCC",
+   "NPC",
+   "HGSC",
+   "RCC",
+   "RMC",
+   "IDC",
+   "PTC",
+   "FTC",
+   "FLHC",
+   "SISCCA"
+  ],
+  "close_siblings": [
+   "HGSC",
+   "FLHC"
+  ]
+ },
+ "NED": {
+  "long": "no evidence of disease",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [
+   "NAFLD"
+  ],
+  "close_siblings": [
+   "NAFLD"
+  ]
+ },
+ "GCTB": {
+  "long": "giant cell tumor of bone",
+  "defs": 1,
+  "mentions": 3,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "EWSR1": {
+  "long": "ews gene",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "SIJ": {
+  "long": "sacroiliac joint",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "FLHC": {
+  "long": "fibrolamellar hepatocellular carcinoma",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [
+   "BCC",
+   "ACC",
+   "CSCC",
+   "ESCC",
+   "SCC",
+   "NPC",
+   "HGSC",
+   "RCC",
+   "RMC",
+   "IDC",
+   "PTC",
+   "FTC",
+   "HCC",
+   "SISCCA"
+  ],
+  "close_siblings": [
+   "HGSC",
+   "FTC",
+   "HCC"
+  ]
+ },
+ "NAFLD": {
+  "long": "non-alcoholic fatty liver disease",
+  "defs": 2,
+  "mentions": 4,
+  "siblings": [
+   "NED"
+  ],
+  "close_siblings": [
+   "NED"
+  ]
+ },
+ "CLL": {
+  "long": "chronic lymphocytic leukemia",
+  "defs": 4,
+  "mentions": 57,
+  "siblings": [
+   "CML",
+   "AML",
+   "APL",
+   "ALL"
+  ],
+  "close_siblings": [
+   "CML"
+  ]
+ },
+ "SLL": {
+  "long": "small lymphocytic lymphoma",
+  "defs": 1,
+  "mentions": 10,
+  "siblings": [
+   "CHL",
+   "NLPHL",
+   "DLBCL",
+   "FL",
+   "NHL",
+   "BL",
+   "MGZL",
+   "PMBL",
+   "HL",
+   "CBCL",
+   "PCL",
+   "CTCL",
+   "PCMZL",
+   "PCFCL"
+  ],
+  "close_siblings": []
+ },
+ "CBCL": {
+  "long": "cutaneous b-cell lymphoma",
+  "defs": 4,
+  "mentions": 8,
+  "siblings": [
+   "CHL",
+   "NLPHL",
+   "DLBCL",
+   "FL",
+   "NHL",
+   "BL",
+   "MGZL",
+   "PMBL",
+   "HL",
+   "SLL",
+   "PCL",
+   "CTCL",
+   "PCMZL",
+   "PCFCL"
+  ],
+  "close_siblings": [
+   "CHL",
+   "DLBCL",
+   "BL",
+   "PMBL",
+   "PCL",
+   "CTCL",
+   "PCMZL",
+   "PCFCL"
+  ]
+ },
+ "PCL": {
+  "long": "primary cutaneous lymphoma",
+  "defs": 3,
+  "mentions": 6,
+  "siblings": [
+   "CHL",
+   "NLPHL",
+   "DLBCL",
+   "FL",
+   "NHL",
+   "BL",
+   "MGZL",
+   "PMBL",
+   "HL",
+   "SLL",
+   "CBCL",
+   "CTCL",
+   "PCMZL",
+   "PCFCL"
+  ],
+  "close_siblings": [
+   "CHL",
+   "NLPHL",
+   "DLBCL",
+   "PMBL",
+   "CBCL",
+   "CTCL",
+   "PCMZL",
+   "PCFCL"
+  ]
+ },
+ "CTCL": {
+  "long": "cutaneous t-cell lymphoma",
+  "defs": 2,
+  "mentions": 3,
+  "siblings": [
+   "CHL",
+   "NLPHL",
+   "DLBCL",
+   "FL",
+   "NHL",
+   "BL",
+   "MGZL",
+   "PMBL",
+   "HL",
+   "SLL",
+   "CBCL",
+   "PCL",
+   "PCMZL",
+   "PCFCL"
+  ],
+  "close_siblings": [
+   "CHL",
+   "DLBCL",
+   "CBCL",
+   "PCL",
+   "PCMZL",
+   "PCFCL"
+  ]
+ },
+ "PCMZL": {
+  "long": "primary cutaneous marginal zone lymphoma",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [
+   "CHL",
+   "NLPHL",
+   "DLBCL",
+   "FL",
+   "NHL",
+   "BL",
+   "MGZL",
+   "PMBL",
+   "HL",
+   "SLL",
+   "CBCL",
+   "PCL",
+   "CTCL",
+   "PCFCL"
+  ],
+  "close_siblings": [
+   "CHL",
+   "NLPHL",
+   "DLBCL",
+   "MGZL",
+   "PMBL",
+   "CBCL",
+   "PCL",
+   "CTCL",
+   "PCFCL"
+  ]
+ },
+ "PCFCL": {
+  "long": "primary cutaneous follicle center lymphoma",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [
+   "CHL",
+   "NLPHL",
+   "DLBCL",
+   "FL",
+   "NHL",
+   "BL",
+   "MGZL",
+   "PMBL",
+   "HL",
+   "SLL",
+   "CBCL",
+   "PCL",
+   "CTCL",
+   "PCMZL"
+  ],
+  "close_siblings": [
+   "CHL",
+   "NLPHL",
+   "DLBCL",
+   "FL",
+   "PMBL",
+   "CBCL",
+   "PCL",
+   "CTCL",
+   "PCMZL"
+  ]
+ },
+ "PCBCLs": {
+  "long": "primary cutaneous b-cell lymphomas",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [
+   "CBCLs"
+  ],
+  "close_siblings": [
+   "CBCLs"
+  ]
+ },
+ "PCLPDs": {
+  "long": "primary cutaneous t-cell lymphoproliferative disorders",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "CBCLs": {
+  "long": "cutaneous b-cell lymphomas",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [
+   "PCBCLs"
+  ],
+  "close_siblings": [
+   "PCBCLs"
+  ]
+ },
+ "TURBT": {
+  "long": "transurethral resection of bladder tumor",
+  "defs": 2,
+  "mentions": 17,
+  "siblings": [
+   "WT"
+  ],
+  "close_siblings": []
+ },
+ "BCG": {
+  "long": "bacillus calmettegu\u00e9rin",
+  "defs": 1,
+  "mentions": 18,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "AIN": {
+  "long": "anal intraepithelial neoplasia",
+  "defs": 2,
+  "mentions": 2,
+  "siblings": [
+   "CIN",
+   "MEN"
+  ],
+  "close_siblings": [
+   "CIN"
+  ]
+ },
+ "HRA": {
+  "long": "high-resolution anoscopy",
+  "defs": 2,
+  "mentions": 9,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "DRE": {
+  "long": "digital rectal exam",
+  "defs": 3,
+  "mentions": 8,
+  "siblings": [
+   "CBE"
+  ],
+  "close_siblings": []
+ },
+ "SISCCA": {
+  "long": "siscca superficially invasive squamous cell carcinoma",
+  "defs": 1,
+  "mentions": 5,
+  "siblings": [
+   "BCC",
+   "ACC",
+   "CSCC",
+   "ESCC",
+   "SCC",
+   "NPC",
+   "HGSC",
+   "RCC",
+   "RMC",
+   "IDC",
+   "PTC",
+   "FTC",
+   "HCC",
+   "FLHC"
+  ],
+  "close_siblings": []
+ },
+ "DREs": {
+  "long": "digital rectal exams",
+  "defs": 1,
+  "mentions": 2,
+  "siblings": [],
+  "close_siblings": []
+ },
+ "GP": {
+  "long": "general practitioner",
+  "defs": 1,
+  "mentions": 1,
+  "siblings": [],
+  "close_siblings": []
+ }
+}

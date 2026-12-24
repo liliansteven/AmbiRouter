@@ -1,0 +1,11 @@
+-r requirements.txt
+torch
+transformers
+sentencepiece
+sentence-transformers
+faiss-cpu
+networkx
+tqdm
+mlflow
+fastapi
+uvicorn

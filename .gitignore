@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+mlflow.db
+mlruns/
+data/*
+!data/README.md
+# Rebuilt by the pipeline (large, or corpus text)
+artifacts*/chunks.jsonl
+artifacts*/triplets.jsonl
+artifacts*/graph.pkl
+artifacts*/*.npy
+artifacts*/adaptive_rag/model/
+artifacts*/audit_log.jsonl

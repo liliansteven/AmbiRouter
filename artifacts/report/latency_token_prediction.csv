@@ -1,0 +1,6 @@
+paradigm,latency_ms,total_tokens
+graph,1.6,-0.2
+hybrid,-0.6,-0.1
+iterative,2.4,3.0
+llm_only,8.3,2.3
+naive,-5.8,0.0

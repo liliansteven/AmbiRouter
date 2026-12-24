@@ -1,0 +1,67 @@
+{
+ "weights": {
+  "quality": 1.0,
+  "latency": 0.15,
+  "cost": 0.15,
+  "ambiguity": 0.5
+ },
+ "q_hat": {
+  "multi_hop|graph": 0.015267175572519083,
+  "multi_hop|hybrid": 0.05343511450381679,
+  "multi_hop|iterative": 0.019083969465648856,
+  "multi_hop|llm_only": 0.003816793893129771,
+  "multi_hop|naive": 0.05725190839694656,
+  "single_hop|graph": 0.315,
+  "single_hop|hybrid": 0.75,
+  "single_hop|iterative": 0.33,
+  "single_hop|llm_only": 0.0,
+  "single_hop|naive": 0.765,
+  "summary|graph": 0.06060606060606061,
+  "summary|hybrid": 0.08585858585858586,
+  "summary|iterative": 0.04040404040404041,
+  "summary|llm_only": 0.005050505050505051,
+  "summary|naive": 0.13636363636363635
+ },
+ "q_prior": {
+  "graph": 0.11969696969696969,
+  "hybrid": 0.27424242424242423,
+  "iterative": 0.11969696969696969,
+  "llm_only": 0.0030303030303030303,
+  "naive": 0.29545454545454547
+ },
+ "l_hat": {
+  "graph": 0.384751589328796,
+  "hybrid": 0.4324490244763251,
+  "iterative": 1.0,
+  "llm_only": 0.025681601351742578,
+  "naive": 0.3543456115016489
+ },
+ "c_hat": {
+  "graph": 0.36170655371617405,
+  "hybrid": 0.3704139105327868,
+  "iterative": 1.0,
+  "llm_only": 0.0262083843467978,
+  "naive": 0.34341699291912914
+ },
+ "s_b": {
+  "llm_only": 0.0,
+  "naive": 0.0,
+  "graph": 0.0,
+  "hybrid": 0.0,
+  "iterative": 0.0
+ },
+ "tau_a": 0.5837445887445888,
+ "tau_c": 0.6509025931358337,
+ "test_metrics": {
+  "correct_rate": 0.23636363636363636,
+  "hallucination_rate": 0.07878787878787878,
+  "abstain_rate": 0.15151515151515152,
+  "selective_acc": 0.2785714285714286,
+  "mean_tokens": 1928.7424242424242,
+  "mean_latency_ms": 2580.802000893847,
+  "correct_amb": 0.38095238095238093,
+  "correct_amb_cf": 0.19047619047619047,
+  "correct_clean": 0.23300970873786409,
+  "halluc_amb": 0.0
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "n": 660,
+ "withheld": 100,
+ "withheld_pct": 15.2,
+ "gate_hallucinated_pct": 7.9,
+ "random_hallucinated_pct": 8.5,
+ "p_hallucinated": 0.1078,
+ "gate_correct_pct": 23.6,
+ "random_correct_pct": 21.3,
+ "p_correct": 5e-05,
+ "withheld_pct_by_set": {
+  "amb": 19.0,
+  "amb_cf": 14.3,
+  "clean": 15.0
+ }
+}

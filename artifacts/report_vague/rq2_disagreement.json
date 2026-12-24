@@ -1,0 +1,29 @@
+{
+ "n": 173,
+ "agreement_adaptive_vs_ambi": 0.2138728323699422,
+ "route_dist": {
+  "adaptive_rag": {
+   "naive": 0.78,
+   "llm_only": 0.214,
+   "iterative": 0.006
+  },
+  "utility_3term": {
+   "llm_only": 1.0
+  },
+  "ambi_4term": {
+   "llm_only": 1.0
+  },
+  "ambi_4term_gate": {
+   "abstain": 0.636,
+   "llm_only": 0.364
+  },
+  "oracle": {
+   "abstain": 0.705,
+   "llm_only": 0.11,
+   "naive": 0.092,
+   "iterative": 0.04,
+   "hybrid": 0.035,
+   "graph": 0.017
+  }
+ }
+}

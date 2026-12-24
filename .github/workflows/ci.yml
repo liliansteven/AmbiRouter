@@ -1,0 +1,28 @@
+# Unit tests on every push; release gate on pull requests that change a candidate router config.
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - run: pytest -q tests
+  release-gate:
+    if: github.event_name == 'pull_request'
+    needs: test
+    runs-on: ubuntu-latest        # uses the cached runs in artifacts/, so no GPU is needed
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - name: Gate every changed candidate config
+        run: |
+          git diff --name-only --diff-filter=AM "origin/${{ github.base_ref }}...HEAD" -- 'configs/candidate_*.yaml' > changed.txt
+          while read -r cfg; do
+            python scripts/release_gate.py --candidate "$cfg"
+          done < changed.txt

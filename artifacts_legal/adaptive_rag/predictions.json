@@ -1,0 +1,5282 @@
+{
+"ultraDomain_legal_0042": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0042_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0054": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0054_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0139": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0139_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0194": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0194_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0208": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0208_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0236": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0236_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0259": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0259_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0261": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0261_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0274": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0274_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0283": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0283_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0317": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0317_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0318": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0318_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0389": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0389_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0406": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0406_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0416": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0416_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0426": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0426_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0438": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0438_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0469": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0469_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0482": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0482_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0490": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0490_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0510": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0510_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0578": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0578_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0603": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0603_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0604": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0604_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0616": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0616_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0656": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0656_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0657": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0657_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0670": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0670_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0683": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0683_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0710": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0710_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0739": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0739_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0751": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0751_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0804": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0804_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0817": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0817_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0827": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0827_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0831": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0831_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0861": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0861_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0875": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0875_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0888": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0888_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0890": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0890_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0928": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0928_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1118": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1118_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1262": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1262_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0629": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0415": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0476": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1221": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0386": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1179": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0232": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0658": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0065": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0057": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1049": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0934": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0504": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0860": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0997": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1056": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0634": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1012": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1021": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0824": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1186": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0841": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0486": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0166": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0611": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0409": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0231": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1075": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0399": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0774": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0941": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1083": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1267": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0189": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0835": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1086": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0085": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0459": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0852": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0577": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0547": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1115": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1010": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0701": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1264": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0987": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0974": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1128": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0736": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1214": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1094": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0921": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1097": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0021": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1044": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0767": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0071": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0908": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0278": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0991": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0046": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0639": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0959": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0243": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0407": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1189": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0369": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0570": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0825": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0717": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0954": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0089": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0853": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0221": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0673": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1162": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0795": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0845": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0368": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0279": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0809": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0707": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0007": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0379": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0434": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0742": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0031": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0382": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0569": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0186": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1272": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1228": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0733": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0161": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0538": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0056": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1215": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1057": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0818": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0481": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0468": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0162": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0444": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0722": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0458": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0539": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0923": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0832": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0349": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0289": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0241": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0242": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0927": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0602": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0618": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0920": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0763": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0245": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0229": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1041": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0034": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0136": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0284": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0275": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0708": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0463": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0428": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1017": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1150": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0487": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1105": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0894": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1223": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0497": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0622": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0694": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0576": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0300": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0372": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1175": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0000": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0914": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0351": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1046": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0134": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0067": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0659": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0960": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0097": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0375": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1182": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1104": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0125": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0644": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1145": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0949": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1183": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0138": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0264": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0793": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0627": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0130": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0313": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0523": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1050": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0864": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0534": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1106": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1273": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1117": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0913": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1080": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1233": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0948": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0485": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0848": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0043": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0091": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0729": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0063": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0102": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0265": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0647": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0895": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0414": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1079": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0929": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0727": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0354": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0775": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0636": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1185": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0135": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1081": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0442": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0546": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1130": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0234": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1193": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0677": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0541": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0190": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0098": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0371": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0638": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0277": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0473": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1232": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1202": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0188": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0454": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0433": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0412": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0367": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0561": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0418": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0985": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0342": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0216": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0256": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0032": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1243": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0036": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0084": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0083": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0885": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0180": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0160": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0185": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1213": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0669": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0353": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1238": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0893": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0177": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0815": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0630": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0408": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0594": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1093": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1160": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0018": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0396": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0393": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0291": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0843": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1073": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0322": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0045": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0432": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0452": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0268": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0945": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0356": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0776": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0483": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1102": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0405": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0884": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0050": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0460": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0807": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1003": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1038": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1138": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0779": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1164": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0983": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0116": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0502": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0777": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1240": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0090": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1269": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0568": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0172": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1099": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0366": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0606": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0330": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0836": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0822": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0660": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0678": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0304": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1204": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0665": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0734": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1247": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0358": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0909": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1187": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0306": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0716": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0410": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0571": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0117": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1028": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0128": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0392": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0152": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1209": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1030": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0060": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0019": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1031": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0094": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0567": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0732": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0340": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0286": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0450": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1053": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0496": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1246": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0347": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0980": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0244": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1170": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0950": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0207": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0654": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0866": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0887": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1065": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1167": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0967": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1120": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0676": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0064": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0049": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0424": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0863": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0449": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0746": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0540": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0858": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0350": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0230": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0519": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0423": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0988": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0904": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0044": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0758": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0355": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1101": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0181": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0026": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0363": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0110": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1087": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0146": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0296": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0198": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0566": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1256": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0260": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0557": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1229": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0621": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1211": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1066": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1244": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1005": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1225": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0267": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0524": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0250": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0878": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0879": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0299": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0650": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0096": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1224": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1016": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1212": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0120": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0047": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1147": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0919": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0119": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1091": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1107": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0238": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0165": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0819": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0068": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1027": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0174": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0324": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0233": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0653": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0033": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0632": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0725": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0170": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0747": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1090": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0828": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1242": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0285": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0364": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0263": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0002": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0837": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0968": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1061": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0563": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0272": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0467": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0514": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0937": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0705": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1203": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0507": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0535": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1015": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0581": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1153": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0830": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0800": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0936": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0609": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0023": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0738": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1169": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0430": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0855": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1197": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0882": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1040": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0343": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1196": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0420": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0441": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0947": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0163": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1103": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0062": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0789": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0586": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0484": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0891": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0963": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0910": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1011": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0530": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0443": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0522": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1131": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1216": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1140": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0051": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0251": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0697": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0411": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0082": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0516": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0387": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0744": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0150": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0107": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0741": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0573": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0799": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0886": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0385": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0489": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0479": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0377": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0990": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1092": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1239": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1018": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0525": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0752": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0388": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0834": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0099": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0597": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0391": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1084": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0680": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0584": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0197": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0147": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1143": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0334": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0137": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1208": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0328": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0280": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0781": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1006": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0383": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0281": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1029": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0451": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1125": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0070": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0224": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0059": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0118": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0926": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1248": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0331": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0475": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1142": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0205": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0253": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0010": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0100": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0108": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0750": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1217": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0640": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1200": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0986": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0013": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0972": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1074": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0714": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0713": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1270": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0667": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0520": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0301": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0833": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1148": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0900": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1151": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0115": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0092": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0437": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0061": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0976": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0235": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0846": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0859": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0202": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1166": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0596": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0626": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0105": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1055": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0246": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0583": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0911": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0095": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0610": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0472": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0072": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0421": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1161": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0131": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1168": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0491": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0575": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0413": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0303": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0133": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0691": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0058": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0319": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1171": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0745": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1257": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1144": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0528": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0975": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1259": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0076": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0790": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0144": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0431": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0552": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0022": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0247": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0352": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1072": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1023": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1234": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1172": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0892": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0645": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0461": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1071": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0854": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0548": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0844": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0360": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0816": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0327": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0196": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0005": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0148": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0955": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0592": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0040": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0999": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0492": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0743": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1195": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0477": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0101": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0053": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0157": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1255": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0693": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0500": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0898": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0011": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0390": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0505": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1034": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1178": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0293": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0865": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0587": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1156": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0269": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0607": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0692": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0868": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0992": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0850": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1109": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0439": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0425": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0755": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0499": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0840": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1116": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0551": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0906": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0662": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0695": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0345": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0362": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0918": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0254": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0762": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0506": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0803": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1052": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0753": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0153": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0730": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0952": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0591": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0542": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1113": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0766": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1013": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0996": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0718": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1088": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0326": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0079": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0823": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0679": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0801": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0810": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0248": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0829": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0808": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0772": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0956": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1205": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1124": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0582": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1035": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0595": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1139": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0917": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0646": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0384": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0709": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0374": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0814": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1068": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0897": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1001": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0337": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0724": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0184": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1155": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0154": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0847": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1268": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1063": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0052": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1235": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0228": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0015": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0915": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0726": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1210": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0876": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1048": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0811": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0686": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0041": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0397": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0466": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1220": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0969": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0794": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0075": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0938": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0077": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1082": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0509": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0191": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0129": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0402": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0237": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0685": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1180": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0995": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0078": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1089": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0599": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0764": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0395": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0155": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0728": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0617": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0619": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0440": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0213": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1098": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0620": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1241": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1025": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0217": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0240": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0558": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0193": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0455": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1199": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0641": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0735": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0965": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0004": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1249": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0901": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0028": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0977": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0842": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0515": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1051": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0142": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0737": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0555": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1014": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0872": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0580": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0613": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0464": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1122": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0881": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0903": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0770": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0436": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1047": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1271": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1070": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0731": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0167": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0593": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0749": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0178": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1236": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0896": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0820": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0769": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1127": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1141": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0214": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1177": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0321": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0675": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0127": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0788": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0838": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0305": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0055": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0961": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0601": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1076": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0651": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1266": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0158": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0588": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0252": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0511": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0124": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1218": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0966": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1126": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0025": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0446": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0798": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0839": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1067": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0297": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0422": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0027": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1226": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0204": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0579": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0946": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0203": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1060": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0037": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1008": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0589": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0778": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0812": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1206": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0786": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0598": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0720": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0761": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0768": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0435": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1265": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0249": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0748": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0782": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0282": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1059": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0585": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0223": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0687": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0614": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0791": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1254": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0783": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1002": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0544": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0339": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0111": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0199": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0016": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0664": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1245": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1111": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0590": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0187": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0623": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0270": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1054": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0014": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0529": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1135": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0126": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1275": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0381": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0039": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0427": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0635": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1078": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0615": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0560": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1136": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0517": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0628": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0688": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0624": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1173": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0140": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0417": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0448": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0457": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0553": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0631": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0295": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0215": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0175": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1129": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0370": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0849": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0877": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0380": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0211": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0880": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1251": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0001": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0785": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0902": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0400": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1020": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1222": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0323": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0757": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0805": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0978": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1149": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1174": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1110": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0993": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0932": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1274": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0333": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0851": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0574": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1095": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0564": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0643": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0970": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0315": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0226": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0332": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0325": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0159": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0086": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1137": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1039": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0971": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1198": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0024": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0419": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1026": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0856": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0572": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0373": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0401": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0192": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0195": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0521": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0565": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1157": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0341": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1207": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1096": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0132": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0905": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0501": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0672": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0156": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0513": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0696": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0012": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0276": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1108": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0357": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0648": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0465": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1019": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0780": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0104": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0684": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0998": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0462": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1121": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1191": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0873": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0711": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0206": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0559": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0912": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0219": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0314": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0933": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1133": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1260": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0562": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0112": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0671": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1159": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1152": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0006": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0925": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0179": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1000": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0093": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0666": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0478": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0080": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1188": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0106": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1114": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0488": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0982": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1069": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1184": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0754": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0222": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0883": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1037": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0773": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0756": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0889": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0661": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0470": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0931": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0456": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1163": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0784": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0939": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0760": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0309": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1009": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1132": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0712": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0346": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0329": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0935": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0806": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1258": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0957": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0498": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0445": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0663": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1123": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1176": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1230": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0271": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0429": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0495": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0924": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0943": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1100": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0549": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0503": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0869": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0182": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0073": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0173": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1043": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0494": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0637": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0655": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1252": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0359": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0706": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0721": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0681": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1004": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0081": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0074": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0532": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0600": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1181": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0122": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0398": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0087": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0700": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0201": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0633": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1042": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0543": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0765": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0168": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0787": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0183": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0907": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0862": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0527": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0545": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0979": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0255": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1045": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0642": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0953": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0608": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0336": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0302": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0262": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0066": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0493": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0537": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0870": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0474": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0981": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1036": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0930": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0740": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1062": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1201": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0556": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0518": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1192": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0287": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0365": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0292": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0942": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1134": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0771": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0554": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0009": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0689": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0826": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0792": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0225": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1085": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1058": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0169": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0526": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0973": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1190": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1250": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0704": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0690": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0703": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0719": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1165": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0471": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0149": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0447": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0069": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0171": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0151": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0266": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0008": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0871": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0218": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0480": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0141": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1219": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0164": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0294": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0200": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1146": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0088": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1033": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0723": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0796": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0802": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1119": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0674": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0257": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0668": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0994": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0699": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0813": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1194": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1022": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0531": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0625": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0030": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0916": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0103": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0605": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0698": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0029": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0209": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0113": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0258": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0821": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0020": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0109": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0759": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1253": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0649": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0273": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0316": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0143": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0857": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0035": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1032": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0361": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0550": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1263": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0404": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0453": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0348": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0227": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1112": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0715": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0702": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0874": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0533": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0123": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0003": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0335": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0951": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0114": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0048": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0239": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0376": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0612": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0210": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0288": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0797": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0145": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0320": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0017": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0298": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1154": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1231": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0310": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1024": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0989": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0899": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0964": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0984": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0940": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0682": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0290": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1227": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0308": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0338": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0121": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1261": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1237": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0312": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0962": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0307": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0508": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0867": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1276": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0344": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0038": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0652": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0403": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0394": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0176": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0311": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0220": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1077": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0378": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0512": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0922": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0536": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_1064": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"ultraDomain_legal_0958": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_1158": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_1007": {
+"level": "B",
+"paradigm": "naive"
+},
+"ultraDomain_legal_0944": {
+"level": "C",
+"paradigm": "iterative"
+},
+"ultraDomain_legal_0212": {
+"level": "A",
+"paradigm": "llm_only"
+}
+}

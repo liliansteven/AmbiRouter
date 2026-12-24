@@ -1,0 +1,9438 @@
+{
+"graphragBench_medical_0004": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0004_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0007": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0007_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0009": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0009_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0011": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0011_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0012": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0012_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0013": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0013_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0016": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0016_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0017": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0017_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0018": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0018_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0019": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0019_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0020": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0020_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0021": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0021_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0022": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0022_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0023": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0023_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0024": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0024_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0025": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0025_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0027": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0027_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0028": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0028_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0029": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0029_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0030": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0030_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0033": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0033_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0036": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0036_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0037": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0037_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0040": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0040_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0042": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0042_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0043": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0043_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0044": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0044_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0046": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0046_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0047": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0047_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0048": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0048_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0049": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0049_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0050": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0050_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0051": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0051_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0052": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0052_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0053": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0053_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0054": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0054_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0056": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0056_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0057": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0057_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0058": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0058_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0059": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0059_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0060": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0060_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0061": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0061_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0063": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0063_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0064": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0064_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0065": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0065_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0066": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0066_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0067": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0067_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0068": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0068_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0069": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0069_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0070": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0070_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0071": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0071_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0072": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0072_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0073": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0073_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0075": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0075_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0076": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0076_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0077": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0077_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0078": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0078_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0079": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0079_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0080": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0080_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0081": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0081_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0082": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0082_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0083": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0083_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0084": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0084_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0085": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0085_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0086": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0086_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0087": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0087_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0088": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0088_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0089": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0089_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0090": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0090_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0091": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0091_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0092": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0092_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0093": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0093_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0096": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0096_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0097": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0097_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0098": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0098_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0099": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0099_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0100": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0100_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0101": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0101_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0102": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0102_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0103": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0103_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0104": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0104_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0105": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0105_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0106": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0106_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0107": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0107_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0108": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0108_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0109": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0109_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0110": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0110_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0111": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0111_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0112": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0112_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0113": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0113_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0114": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0114_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0115": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0115_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0117": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0117_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0118": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0118_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0119": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0119_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0120": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0120_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0121": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0121_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0122": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0122_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0123": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0123_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0124": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0124_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0125": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0125_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0129": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0129_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0130": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0130_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0131": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0131_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0132": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0132_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0133": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0133_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0134": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0134_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0135": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0135_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0136": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0136_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0138": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0138_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0139": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0139_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0140": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0140_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0141": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0141_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0142": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0142_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0144": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0144_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0145": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0145_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0147": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0147_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0148": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0148_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0150": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0150_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0151": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0151_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0152": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0152_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0153": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0153_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0154": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0154_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0155": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0155_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0157": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0157_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0160": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0160_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0161": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0161_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0162": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0162_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0163": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0163_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0164": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0164_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0165": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0165_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0166": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0166_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0167": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0167_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0183": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0183_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0184": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0184_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0185": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0185_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0186": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0186_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0187": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0187_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0196": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0196_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0199": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0199_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0202": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0202_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0203": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0203_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0204": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0204_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0205": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0205_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0206": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0206_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0207": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0207_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0208": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0208_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0209": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0209_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0211": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0211_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0212": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0212_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0213": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0213_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0214": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0214_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0215": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0215_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0216": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0216_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0235": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0235_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0241": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0241_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0244": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0244_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0284": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0284_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0285": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0285_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0286": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0286_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0287": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0287_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0288": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0288_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0289": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0289_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0290": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0290_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0292": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0292_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0295": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0295_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0296": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0296_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0299": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0299_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0300": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0300_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0302": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0302_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0303": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0303_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0307": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0307_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0308": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0308_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0311": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0311_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0314": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0314_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0331": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0331_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0332": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0332_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0333": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0333_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0345": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0345_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0347": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0347_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0348": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0348_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0357": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0357_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0359": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0359_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0360": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_0360_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0361": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0361_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0363": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0363_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0405": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0405_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0406": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0406_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0407": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0407_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0408": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0408_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0409": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0409_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0411": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0411_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0412": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_0412_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0413": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0413_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0414": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0414_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0415": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0415_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0416": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0416_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_0417": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0417_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0419": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0419_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0420": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0420_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0421": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0421_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0422": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0422_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0423": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0423_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0424": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0424_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0425": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0425_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0426": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0426_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_0428": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0428_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0429": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0429_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0430": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0430_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0431": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0431_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0432": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0432_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0433": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0433_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0434": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0434_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0435": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0435_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0436": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0436_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0462": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0462_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0483": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0483_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0484": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0484_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0488": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0488_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0518": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0518_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0550": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0550_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0559": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0559_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0562": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0562_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0625": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0625_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0626": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0626_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0627": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0627_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0628": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0628_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0629": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0629_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_0630": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0630_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0631": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0631_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0632": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0632_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0633": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0633_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0634": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0634_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0635": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0635_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0636": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0636_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0637": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0637_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0638": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0638_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0639": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0639_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0640": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0640_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0641": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0641_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0642": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0642_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0643": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0643_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0644": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0644_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0645": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0645_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0646": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0646_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0647": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0647_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0648": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0648_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0649": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0649_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0650": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0650_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0651": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0651_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0652": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0652_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0653": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0653_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0654": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0654_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0655": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0655_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0656": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0656_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0657": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0657_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0672": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0672_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0685": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0685_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_0690": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0690_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0691": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0691_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0692": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0692_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0693": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0693_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0694": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0694_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0695": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0695_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0696": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0696_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0697": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0697_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0698": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0698_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0699": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0699_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0700": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0700_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0701": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0701_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0702": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0702_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0703": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0703_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0704": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0704_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0705": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0705_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0706": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0706_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0707": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0707_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0708": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0708_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0709": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0709_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0710": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0710_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0711": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0711_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0712": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0712_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0713": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0713_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0714": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0714_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0715": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0715_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0716": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0716_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0717": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0717_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0718": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0718_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0719": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0719_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0723": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0723_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0731": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0731_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0733": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0733_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_0734": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0734_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0735": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0735_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0736": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0736_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0753": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0753_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0756": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0756_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0757": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0757_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0758": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0758_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0761": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0761_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0762": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0762_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0767": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0767_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0770": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0770_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0771": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0771_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0772": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0772_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0773": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0773_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0774": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0774_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0776": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0776_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0777": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0777_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0780": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0780_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0781": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0781_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0783": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0783_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0784": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0784_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0785": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0785_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0786": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0786_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0789": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0789_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0790": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0790_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0791": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0791_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0792": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0792_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0793": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0793_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0794": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0794_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0795": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0795_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0796": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0796_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0797": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0797_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0798": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0798_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0799": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0799_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0800": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0800_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0801": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0801_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0802": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0802_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0803": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0803_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0804": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0804_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0805": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0805_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0806": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0806_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0807": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0807_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0811": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0811_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0812": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0812_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0833": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0833_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0860": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0860_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0878": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0878_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0879": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0879_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0887": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0887_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0889": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0889_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0892": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0892_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0893": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0893_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0897": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0897_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0901": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0901_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0904": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0904_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0905": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0905_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0910": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0910_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0914": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0914_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0924": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0924_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0927": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0927_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0929": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0929_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0938": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0938_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0939": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0939_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0941": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0941_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0943": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0943_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0944": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0944_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0945": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0945_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0946": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0946_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0947": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_0947_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0948": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0948_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0949": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0949_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0950": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0950_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0953": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0953_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0954": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0954_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0955": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0955_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0956": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0956_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0957": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0957_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0958": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0958_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0959": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0959_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0960": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0960_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0961": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0961_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0962": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0962_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0963": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0963_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0964": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0964_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0965": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0965_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0966": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0966_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0967": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0967_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0968": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0968_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0969": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0969_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0970": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0970_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1068": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1068_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1070": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1070_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1101": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1101_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1103": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1103_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1104": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1104_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1106": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1106_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1107": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1107_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1108": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1108_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1110": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1110_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1111": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1111_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1112": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1112_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1113": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1113_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1114": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1114_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1115": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1115_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1116": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1116_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1117": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1117_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1118": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1118_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1119": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1119_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1120": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1120_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1121": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1121_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1122": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1122_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1123": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1123_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1124": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1124_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1125": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1125_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1126": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1126_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1127": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1127_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1128": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1128_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1129": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1129_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1130": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1130_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1131": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1131_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1132": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1132_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1133": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1133_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1134": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1134_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1135": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1135_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1136": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1136_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1137": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1137_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1138": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1138_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1139": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1139_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1140": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1140_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1142": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1142_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1143": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1143_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1144": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1144_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1145": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1145_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1146": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1146_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1147": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1147_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1148": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1148_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1149": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1149_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1150": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1150_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1151": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1151_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1152": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1152_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1153": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1153_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1154": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1154_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1155": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1155_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1156": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1156_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1157": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1157_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1160": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1160_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1162": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1162_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1164": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1164_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1165": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1165_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1168": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1168_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1181": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1181_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1184": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1184_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1199": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1199_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1218": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1218_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1219": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1219_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1220": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_1220_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1222": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1222_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1226": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1226_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1227": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1227_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1229": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1229_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1230": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1230_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1231": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1231_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1238": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1238_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_1252": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1252_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1253": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_1253_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_1279": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1279_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1287": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1287_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1290": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1290_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1293": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1293_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1294": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1294_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1301": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1301_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1303": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1303_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1317": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1317_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1332": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1332_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1337": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1337_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1338": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1338_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1341": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1341_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1343": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1343_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1371": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1371_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1382": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1382_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1383": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1383_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1384": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1384_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1385": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1385_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_1386": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1386_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1387": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1387_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1388": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1388_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1389": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1389_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1390": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1390_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1391": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1391_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1392": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1392_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1393": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1393_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1394": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1394_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1395": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1395_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1396": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1396_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1412": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1412_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1413": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1413_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1414": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1414_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1415": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1415_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1416": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1416_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1417": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1417_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1418": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1418_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1419": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1419_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1420": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1420_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1421": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1421_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1422": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1422_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1423": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1423_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1424": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1424_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1425": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1425_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1426": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1426_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1440": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1440_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1449": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1449_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1456": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_1456_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_1457": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1457_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1458": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1458_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1459": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1459_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1460": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1460_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1461": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1461_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1462": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1462_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1463": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1463_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1464": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1464_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1465": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1465_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1466": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1466_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1467": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1467_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1468": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1468_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1469": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1469_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1470": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1470_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1471": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1471_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1476": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1476_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1483": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1483_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1484": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1484_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1504": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1504_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_1506": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1506_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1510": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1510_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1511": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1511_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1512": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1512_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1515": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1515_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1520": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1520_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1522": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1522_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1532": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1532_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1533": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1533_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1534": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1534_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1535": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1535_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1537": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1537_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1538": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1538_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_1539": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1539_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1540": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1540_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1541": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1541_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1542": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1542_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1543": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1543_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1544": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1544_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1546": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1546_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1560": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1560_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1574": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1574_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1580": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1580_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1582": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_1582_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_1587": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1587_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1588": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_1588_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_1599": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1599_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1616": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1616_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1617": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1617_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1618": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1618_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1619": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1619_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1620": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1620_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1621": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1621_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1622": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1622_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1623": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1623_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1624": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1624_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1625": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1625_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1627": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_1627_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1628": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1628_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1629": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1629_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1630": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1630_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1631": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1631_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1632": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1632_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1633": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1633_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1634": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1634_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1635": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1635_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1636": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1636_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1637": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1637_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1638": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1638_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1639": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1639_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1640": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1640_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1641": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1641_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1642": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1642_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1643": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1643_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1644": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1644_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1645": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1645_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1646": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1646_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1647": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1647_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1648": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1648_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1649": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1649_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1650": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1650_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1651": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1651_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1652": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1652_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1653": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1653_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1654": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1654_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1655": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1655_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1656": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1656_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1657": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1657_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1658": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1658_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1659": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1659_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1660": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1660_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1663": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1663_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1678": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1678_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1680": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1680_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1681": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1681_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1683": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1683_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1684": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1684_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1697": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1697_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1699": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1699_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1707": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1707_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1708": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1708_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1709": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1709_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1710": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1710_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1711": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1711_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1712": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1712_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1713": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1713_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1726": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1726_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1741": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1741_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1765": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1765_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1766": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1766_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1767": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1767_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1768": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1768_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1769": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1769_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1770": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1770_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1771": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1771_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1772": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1772_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1773": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1773_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1783": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1783_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1784": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1784_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1785": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1785_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1786": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1786_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1787": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1787_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1788": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1788_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1789": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1789_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1790": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1790_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1791": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1791_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1795": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1795_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1801": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1801_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1802": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1802_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1803": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_1803_cf": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_1805": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1805_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1806": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1806_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1807": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1807_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1808": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1808_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1809": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1809_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1810": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1810_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1811": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1811_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1812": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1812_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1813": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1813_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1814": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1814_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1815": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1815_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1839": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1839_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1842": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1842_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1853": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1853_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1854": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1854_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1855": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1855_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1856": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1856_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1857": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1857_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1858": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1858_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1859": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1859_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1861": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1861_cf": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1862": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1862_cf": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0985": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0624": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0752": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1822": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0597": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1747": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0442": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1012": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0217": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0193": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1550": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1362": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0819": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1281": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1474": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1557": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0990": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1492": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1501": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1244": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1870": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1754": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1261": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0768": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0341": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0942": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0618": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0441": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1578": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0609": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1185": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1369": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1590": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1886": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1846": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0372": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1255": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1593": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0238": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0732": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1272": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0900": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0863": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1668": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1490": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1053": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1883": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1447": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1433": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1685": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1089": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1804": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1602": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1350": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1605": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0074": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1536": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1176": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0223": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1333": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0487": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1452": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0178": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0995": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1403": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0452": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0616": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1757": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0580": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0890": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1245": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1069": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1398": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0243": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1273": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0402": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1026": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1729": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1207": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1265": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0579": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0489": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1224": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1059": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0010": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0590": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0675": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1094": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0149": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_0593": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0888": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0369": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1891": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1835": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1086": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0336": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0853": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0192": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1892": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1558": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1237": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0763": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0745": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0337": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0684": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1075": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0730": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0854": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1352": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1250": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0558": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0498": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0450": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0451": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1356": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0932": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0974": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1349": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1172": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0454": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0439": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1529": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0159": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0305": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0493": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0482": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1060": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0740": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0668": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1497": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1722": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0769": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1613": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1318": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1830": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0810": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0978": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1046": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0899": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0509": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0583": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1749": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0000": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1342": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0561": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1547": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0301": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0219": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1013": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1404": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0252": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0586": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1756": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1612": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0280": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1000": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1717": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1378": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1817": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0309": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0472": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1205": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0983": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0293": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0523": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0838": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1551": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1284": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0849": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1614": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1828": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1676": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1340": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1585": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1841": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1377": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0766": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1268": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0175": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0246": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1082": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0201": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0257": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0473": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1003": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1319": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0623": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1584": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1357": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1080": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0565": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1186": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0992": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1759": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0304": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1586": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0682": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0862": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1693": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0444": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1776": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1030": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0856": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0373": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0253": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0582": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0994": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0486": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0749": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1840": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1794": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0371": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0726": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1296": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1251": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1093": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1262": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1041": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0680": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0466": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0156": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1860": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0169": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0237": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0236": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1310": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0362": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0335": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0368": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1820": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1023": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0564": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1847": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1316": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0355": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1235": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0986": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0617": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0921": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1607": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1733": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0045": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0606": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0603": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0500": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1263": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1603": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0530": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0177": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0673": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0724": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0476": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1374": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0567": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1187": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0764": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1626": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0615": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1309": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0182": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0737": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1221": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1481": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1695": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1703": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1190": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1737": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1443": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0271": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0817": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1188": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1600": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0245": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1888": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0886": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0350": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1682": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0577": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0934": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0538": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1256": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1242": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1014": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1031": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0513": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1797": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1019": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1454": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1087": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1866": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0569": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1334": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1761": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0515": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1067": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0619": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0891": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1495": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0272": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1524": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0283": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0602": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0324": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1816": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1526": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0197": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0055": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1527": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0249": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0885": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1085": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0548": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0495": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0721": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1563": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0809": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1865": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0556": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1837": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0453": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1744": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1379": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0389": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1010": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1286": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1312": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1573": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1740": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1432": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1399": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1029": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0210": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0181": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0665": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1283": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0720": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1098": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0855": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1278": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0560": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0440": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0834": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0664": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1473": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1328": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0176": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1166": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0566": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1798": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0364": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0127": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0574": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0265": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1601": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0318": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0505": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0380": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0884": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1876": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0469": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0873": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1439": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0977": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1818": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1575": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1596": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1493": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1608": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0475": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0839": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0459": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1302": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1304": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0508": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1006": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0251": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1736": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1505": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1819": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0275": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0179": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1719": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1354": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0274": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1325": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_1553": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0447": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0340": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1239": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0220": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1523": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0352": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0532": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0443": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1009": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0158": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0988": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1078": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0346": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1099": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1604": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1247": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1851": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0494": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0575": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0471": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0002": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1257": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1836": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0578": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0881": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0480": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0744": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0828": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1372": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1057": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1796": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0822": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0850": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1503": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0906": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1725": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1249": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1212": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1370": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0937": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0095": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1091": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1358": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0670": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1280": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1780": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1313": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1549": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0552": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1779": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0661": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0681": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1397": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0338": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1849": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0200": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1201": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0912": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0765": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1321": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1428": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1345": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1499": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0845": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0683": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0837": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1694": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1477": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1705": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0188": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0460": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1049": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0620": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0234": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0830": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0598": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1096": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0322": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0262": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1569": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0895": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1211": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1716": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0596": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0778": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_0759": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0588": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1475": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1606": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1848": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1498": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0840": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1109": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0599": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1260": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0254": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0925": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0601": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1597": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1033": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0909": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0379": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0319": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1611": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0542": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0306": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1833": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0536": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0490": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1198": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1494": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0594": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0491": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1269": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0004_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0007_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0009_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0011_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0012_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0013_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0016_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0017_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0018_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0019_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0020_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0021_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0022_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0023_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0024_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0025_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0027_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0028_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0029_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0030_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0033_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0036_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0037_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0040_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0042_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0043_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0044_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0046_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0047_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0048_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0049_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0050_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0051_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0052_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0053_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0054_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0056_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0057_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0058_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0059_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0060_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0061_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0096_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0097_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0098_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0099_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0100_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0101_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0102_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0103_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0104_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0105_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0106_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0107_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0108_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0109_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0110_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0111_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0112_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0113_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0114_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0115_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0117_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0118_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0119_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0120_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0121_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0122_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0123_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0124_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0125_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0129_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0130_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0131_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0132_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0133_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0134_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0135_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0136_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0138_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0139_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0140_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0141_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0142_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0144_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0145_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0147_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0148_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0150_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0151_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0152_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0153_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0154_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0155_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0157_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0160_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0161_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0162_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0163_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0164_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0165_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0166_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0167_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0183_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0184_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0185_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0186_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0187_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0196_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0199_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0202_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0203_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0204_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0205_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0206_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0207_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0208_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0209_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0211_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0212_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0213_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0214_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0215_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0216_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0284_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0285_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0286_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0287_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0288_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0289_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0290_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0292_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0295_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0296_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0299_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0300_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0302_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0303_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0307_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0308_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0311_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0331_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0332_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0333_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0345_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0347_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0348_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0357_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0359_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0360_un": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_0361_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0363_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0405_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0406_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0407_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0408_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0409_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0411_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0412_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0413_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0415_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0416_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0417_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0419_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0420_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0421_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0422_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0423_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0424_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0425_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0426_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0428_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0429_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0430_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0431_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0432_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0433_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0434_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0435_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0436_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0562_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0626_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0627_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0628_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0629_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0631_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0632_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0633_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0634_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0635_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0636_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0637_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0638_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0639_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0640_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0641_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0642_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0643_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0644_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0645_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0646_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0647_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0648_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0649_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0650_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0651_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0652_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0653_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0654_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0655_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0656_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0657_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0690_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0691_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0692_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0693_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0694_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0695_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0696_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0697_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0698_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0699_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0700_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0701_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0702_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0703_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0704_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0705_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0706_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0707_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0708_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0709_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0710_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0711_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0712_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0713_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0714_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0715_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0716_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0717_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0718_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0719_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0753_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0756_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0757_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0758_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0761_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0762_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0767_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0770_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0771_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0772_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0773_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0774_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0776_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0777_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0780_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0781_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0783_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0784_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0785_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0786_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0789_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0790_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0791_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0792_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0793_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0794_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0795_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0796_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0797_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0798_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0799_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0800_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0801_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0802_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0803_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0804_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0805_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0806_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0807_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0811_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0812_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0878_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0879_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0887_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0889_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0892_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0893_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0897_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0901_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0904_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0905_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0924_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0927_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0938_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0941_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0943_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0944_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0945_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0946_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0947_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0948_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0949_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0950_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0953_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0954_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0955_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0956_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0957_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0958_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0959_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0960_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0961_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0962_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0963_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0964_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0965_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0966_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0967_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_0968_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0969_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_0970_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1068_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1101_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1103_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1106_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1107_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1108_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1110_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1111_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1112_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1125_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1128_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1129_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1130_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1131_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1132_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1133_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1134_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1135_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1136_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1137_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1138_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1139_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1140_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1142_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1143_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1144_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1145_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1146_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1147_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1148_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1149_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1150_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1151_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1152_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1153_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1154_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1155_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1156_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1157_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1160_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1162_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1164_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1165_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1168_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1181_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1218_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1219_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1220_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1222_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1226_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1227_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1229_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1230_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1231_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1238_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1252_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1253_un": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_1279_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1287_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1290_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1337_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1341_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1382_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1383_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1384_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1385_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1386_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1387_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1388_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1389_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1390_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1391_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1392_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1393_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1395_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1396_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1412_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1413_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1414_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1415_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1416_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1417_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1418_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1419_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1420_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1421_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1422_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1423_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1424_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1425_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1426_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1449_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1456_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1457_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1458_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1459_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1460_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1461_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1462_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1463_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1464_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1465_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1466_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1467_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1468_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1469_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1470_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1471_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1504_un": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_1506_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1510_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1511_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1512_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1515_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1520_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1522_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1532_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1533_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1534_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1535_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1537_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1538_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1539_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1540_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1541_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1542_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1543_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1544_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1546_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1560_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1574_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1580_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1582_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1587_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1588_un": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_1624_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1625_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1627_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1628_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1629_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1630_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1631_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1632_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1633_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1634_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1635_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1636_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1637_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1638_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1639_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1640_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1641_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1642_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1643_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1644_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1645_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1646_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1647_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1648_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1649_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1650_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1651_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1652_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1653_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1654_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1655_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1656_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1657_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1658_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1659_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1660_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1678_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1680_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1681_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1683_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1697_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1699_un": {
+"level": "C",
+"paradigm": "iterative"
+},
+"graphragBench_medical_1707_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1708_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1709_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1710_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1711_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1712_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1713_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1741_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1765_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1766_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1767_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1768_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1769_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1770_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1771_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1772_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1773_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1783_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1784_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1785_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1786_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1787_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1788_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1789_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1790_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1791_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1801_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1802_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1803_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1805_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1806_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1807_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1808_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1809_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1810_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1811_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1812_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1813_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1814_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1815_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1839_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1842_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1853_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1854_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1855_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1856_un": {
+"level": "A",
+"paradigm": "llm_only"
+},
+"graphragBench_medical_1857_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1858_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1859_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1861_un": {
+"level": "B",
+"paradigm": "naive"
+},
+"graphragBench_medical_1862_un": {
+"level": "A",
+"paradigm": "llm_only"
+}
+}

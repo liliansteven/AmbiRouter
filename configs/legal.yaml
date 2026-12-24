@@ -1,0 +1,50 @@
+# AmbiRouter — Legal corpus: same settings as default.yaml, only the corpus and the cache folder change.
+# Run any step with:  AMBIROUTER_CONFIG=configs/legal.yaml python scripts/<step>.py
+
+paths:
+  raw_dir: data/ultraDomain_legal
+  work_dir: artifacts_legal      # second corpus, fully separate caches
+  adaptive_rag_data: data/adaptive_rag/data.tar.gz
+
+models:
+  generator: hf.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF:Q4_K_M       # same family as RAGRouter-Bench's LLaMA-3.1-8B backbone
+  judge: hf.co/bartowski/Qwen2.5-14B-Instruct-GGUF:Q4_K_M         # different family from generator -> less self-preference bias
+  embedder: BAAI/bge-m3          # cased tokenizer: "ALL" != "all" (bge-en / e5 lowercase!)
+  ollama_url: http://127.0.0.1:11434
+  num_ctx: 8192
+  parallel: 4
+
+chunking:                       # identical to RAGRouter-Bench ChunkConfig
+  chunk_size: 512
+  overlap: 100
+  encoding: cl100k_base
+
+retrieval:                      # RAGRouter-Bench RetrieverConfig, budget reduced for local compute
+  top_k: 100
+  min_sim: 0.40
+  context_token_budget: 4000    # RRB uses 8000; halved for a single local GPU (documented deviation)
+  graph_seed_entities: 20
+  graph_entity_min_sim: 0.55    # bge-m3 similarity scale is higher than text-embedding-3-small
+  ppr_alpha: 0.85
+  ppr_max_nodes: 100
+  iterative_max_rounds: 3
+  temperature: 0.3
+  max_tokens: 400
+
+paradigms: [llm_only, naive, graph, hybrid, iterative]
+
+router:
+  weights: {quality: 1.0, latency: 0.15, cost: 0.15, ambiguity: 0.5}
+  abstain:
+    enabled: true
+    ambiguity_threshold: null   # null -> calibrated on dev split
+    confidence_threshold: null  # null -> calibrated on dev split
+
+evaluation:
+  dev_fraction: 0.5
+  seed: 834
+
+release_gate:                   # a candidate router config is promoted only if ALL hold on the test split
+  min_correct_rate_delta: 0.0         # must not lose accuracy vs production
+  max_hallucination_rate_delta: 0.0   # must not hallucinate more
+  max_mean_tokens_ratio: 1.10         # at most +10% cost
