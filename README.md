@@ -261,5 +261,3 @@ The code is released under the [MIT license](LICENSE). The prompts in `src/ambir
 RAGRouter-Bench, which also uses the MIT license. The questions, reference answers, and quoted passages belong to their
 original authors.
 
-The `config_sha` values in `artifacts/release_log.jsonl` were computed before the data paths in the configuration files were
-changed for this repository.
